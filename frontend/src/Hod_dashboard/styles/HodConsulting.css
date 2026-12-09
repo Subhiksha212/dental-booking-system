@@ -1,0 +1,42 @@
+/* ================= HOD CONSULTING — LAYOUT ================= */
+
+/* Uses .layout and .dashboard from DoctorAnalysis.css / HodTreatmentDuration.css */
+
+/* ================= SUMMARY TILES ================= */
+
+.hod-consult-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.hod-consult-tile {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hod-consult-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+}
+
+.hod-consult-tile h4 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  margin: 0 0 8px;
+}
+
+.hod-consult-tile p {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+}
+
+.hod-consult-tile-green { color: #16a34a !important; }
+.hod-consult-tile-amber { color: #d97706 !important; }

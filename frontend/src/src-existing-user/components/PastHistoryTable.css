@@ -1,0 +1,80 @@
+/* WRAPPER */
+.past-history-table-wrapper {
+  margin-top: 20px;
+  padding: 10px;
+}
+
+/* SCROLL */
+.past-history-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* TABLE */
+.past-history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+/* HEADER (UNCHANGED - YOUR STYLE) */
+.past-history-table thead th {
+  text-align: center;       /* 🔥 center align like image */
+  font-size: 15px;          /* 🔥 increase size */
+  font-weight: 600;         /* 🔥 clean bold */
+  letter-spacing: 0.5px;    /* 🔥 spacing */
+  text-transform: capitalize; /* 🔥 nice look */
+
+  color: #ffffff;           /* white text */
+  background: #4caf93;      /* your green */
+
+  padding: 14px;
+  border: 1px solid #d1d5db;
+}
+/* BODY CELLS */
+.past-history-table tbody td {
+  padding: 12px;
+  font-size: 14px;
+  color: #1e293b;
+  border: 1px solid #d1d5db;
+  text-align: center;
+}
+
+/* ALTERNATE ROW COLORS */
+.past-history-table tbody tr:nth-child(odd) {
+  background: #f9fafb;
+}
+
+.past-history-table tbody tr:nth-child(even) {
+  background: #e5e7eb;
+}
+
+/* HOVER EFFECT */
+.past-history-table tbody tr:hover {
+  background: #e0f2fe;
+}
+
+/* LINKS */
+.past-history-link {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.past-history-link:hover {
+  text-decoration: underline;
+}
+
+.past-history-link-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.past-history-link-btn:hover {
+  text-decoration: underline;
+}

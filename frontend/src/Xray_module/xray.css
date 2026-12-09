@@ -1,0 +1,157 @@
+:root {
+  --xray-green: #4caf93;
+  --xray-green-dark: #329a7c;
+  --xray-mint: #dcefed;
+  --xray-ink: #1f2937;
+  --xray-muted: #667085;
+  --xray-bg: #f4f6f9;
+}
+
+.xray-dashboard-clean {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--xray-bg);
+  padding: 40px 20px;
+  box-sizing: border-box;
+  position: relative;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--xray-ink);
+}
+
+.xray-top-right-bar {
+  position: absolute;
+  top: 24px;
+  right: 34px;
+  z-index: 10;
+}
+
+.xray-logout-btn {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 22px;
+  background: var(--xray-green);
+  box-shadow: 0 4px 15px rgba(76, 175, 147, 0.3);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.xray-logout-btn:hover { background: var(--xray-green-dark); transform: translateY(-1px); }
+
+.xray-panel {
+  box-sizing: border-box;
+  width: min(100%, 560px);
+  margin: 0 auto;
+  padding: 40px 44px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+.xray-panel h2 { margin: 0 0 16px; font-size: 24px; font-weight: 600; color: var(--xray-ink); text-align: center; }
+
+.patient-search-container { display: flex; flex-direction: column; gap: 4px; margin-top: 14px; }
+.search-field-group { display: flex; flex-direction: column; }
+.search-field-group label { margin: 12px 0 6px !important; font-size: 14px !important; font-weight: 600; color: var(--xray-ink); }
+
+.xray-panel input,
+.xray-panel select {
+  box-sizing: border-box; width: 100%; height: 43px; padding: 0 14px;
+  border: 1px solid #e2e8f0; border-radius: 8px; background: #eef3f8;
+  font-size: 14px; transition: 0.2s;
+}
+.xray-panel input:focus, .xray-panel select:focus {
+  outline: none; border-color: var(--xray-green);
+  box-shadow: 0 0 0 2px rgba(76,175,147,0.15); background: #fff;
+}
+
+.xray-back-btn {
+  display: inline-flex !important;
+  align-items: center;
+  width: auto !important;
+  height: auto !important;
+  margin: 14px 0 0 !important;
+  padding: 10px 22px !important;
+  background: var(--xray-green) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  color: #fff !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(76,175,147,0.3) !important;
+  transition: 0.2s;
+}
+.xray-back-btn:hover {
+  background: var(--xray-green-dark) !important;
+  transform: translateY(-1px) !important;
+}
+
+.xray-panel button,
+.patient-search-container button.fetch-btn {
+  width: 100%; height: 43px; margin-top: 18px; border: 0; border-radius: 8px;
+  background: var(--xray-green); box-shadow: 0 4px 15px rgba(76,175,147,0.3);
+  color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; transition: 0.2s;
+}
+.xray-panel button:hover, .patient-search-container button.fetch-btn:hover {
+  background: var(--xray-green-dark); transform: translateY(-1px);
+}
+.xray-panel button:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+
+.xray-patient-details {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 22px 0;
+}
+.xray-patient-details span { padding: 13px; border-radius: 8px; background: #eef7f5; color: #344054; font-size: 14px; }
+.xray-patient-details b { display: block; margin-bottom: 6px; color: var(--xray-green-dark); font-size: 12px; }
+
+.xray-panel input[type=file] { height: auto; padding: 11px; }
+
+.xray-preview {
+  display: block; max-width: 100%; max-height: 350px;
+  margin: 20px auto 0; border: 1px solid #d8e5e3; border-radius: 10px;
+}
+
+.xray-error, .xray-message {
+  margin: 14px 0 0; padding: 10px 12px; border-radius: 8px;
+  background: #fff0ed; color: #b42318; font-size: 13px;
+}
+.xray-message { background: #e9f7f1; color: #277558; }
+
+/* Auth page */
+.xray-auth-page {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: var(--xray-bg); padding: 40px 20px; font-family: "Segoe UI", Arial, sans-serif;
+}
+.xray-auth-card {
+  width: min(100%, 420px); background: #fff; border-radius: 18px;
+  padding: 40px 44px; box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  display: flex; flex-direction: column; gap: 6px;
+}
+.xray-login-logo { width: 80px; margin: 0 auto 10px; display: block; }
+.xray-badge {
+  text-align: center; font-size: 12px; font-weight: 600; letter-spacing: 0.5px;
+  color: var(--xray-green-dark); background: var(--xray-mint);
+  padding: 4px 12px; border-radius: 20px; align-self: center; margin-bottom: 6px;
+}
+.xray-auth-card h1 { margin: 0; font-size: 22px; text-align: center; color: var(--xray-ink); }
+.xray-auth-card p { margin: 0 0 10px; font-size: 13px; color: var(--xray-muted); text-align: center; }
+.xray-auth-card label { font-size: 13px; font-weight: 600; color: var(--xray-ink); margin-top: 8px; }
+.xray-auth-card input {
+  width: 100%; box-sizing: border-box; height: 43px; padding: 0 14px;
+  border: 1px solid #e2e8f0; border-radius: 8px; background: #eef3f8; font-size: 14px;
+}
+.xray-auth-card input:focus { outline: none; border-color: var(--xray-green); background: #fff; }
+.xray-auth-card button {
+  margin-top: 16px; height: 43px; border: 0; border-radius: 8px;
+  background: var(--xray-green); color: #fff; font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.xray-auth-card button:hover { background: var(--xray-green-dark); }
+.xray-auth-card button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+@media (max-width: 650px) {
+  .xray-top-right-bar { top: 16px; right: 16px; }
+  .xray-panel, .xray-auth-card { padding: 28px 20px; }
+  .xray-patient-details { grid-template-columns: 1fr; }
+}

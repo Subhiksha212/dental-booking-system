@@ -1,0 +1,18 @@
+.surgery-section .empty-text {
+  color: var(--gray-text);
+  font-size: 14px;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.surgery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 640px) {
+  .surgery-grid {
+    grid-template-columns: 1fr;
+  }
+}

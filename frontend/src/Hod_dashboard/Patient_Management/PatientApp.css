@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.patient-management-page {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+}
+
+/* ================= PAGE TITLE ================= */
+
+.pm-page-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2f3e46;
+  margin: 0 0 18px 0;
+}
+
+.patient-management-page .search {
+  padding: 10px 12px;
+  width: min(340px, 100%);
+  margin-bottom: 16px;
+  border: 1px solid #c8c8c8;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.patient-management-page .search:focus {
+  outline: none;
+  border-color: #4caf93;
+  box-shadow: 0 0 0 3px rgba(76, 175, 147, 0.2);
+}
+
+.patient-management-page .patient-table-wrapper {
+  width: 100%;
+}
+
+/* ================= TABLE ================= */
+
+.pm-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.pm-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(45, 60, 80, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.pm-table th {
+  padding: 14px 14px;
+  text-align: center;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #ffffff;
+  background: #3aa99b;
+  letter-spacing: 0.2px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+}
+
+.pm-table td {
+  padding: 12px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #0f1724;
+  border: 1px solid #e8eef5;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.pm-table tbody tr:nth-child(even) {
+  background: #fbfdfe;
+}
+
+.pm-table tbody tr:hover {
+  background: rgba(45, 60, 80, 0.04);
+  transition: background 150ms ease;
+}
+
+.pm-name,
+.pm-forwarded-by {
+  text-align: left;
+  font-weight: 500;
+}
+
+.pm-complaint,
+.pm-reason {
+  text-align: left;
+  max-width: 220px;
+  white-space: normal;
+  line-height: 1.4;
+}
+
+/* ================= STATUS BADGES ================= */
+
+.pm-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pm-status-scheduled {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+
+.pm-status-completed {
+  background: #dcfce7;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+}
+
+.pm-status-pending {
+  background: #fffbf0;
+  color: #856404;
+  border: 1px solid #fde68a;
+}
+
+.pm-status-reviewed {
+  background: #dcfce7;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+}
+
+.patient-management-page .patient-id {
+  color: #1976d2;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.patient-management-page .patient-id:focus-visible {
+  outline: 2px solid #1976d2;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.patient-management-page .disabled-btn {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: gray;
+}
+
+.pm-action-btns {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.pm-view-btn {
+  background: #2f8f83;
+  color: #fff;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 150ms ease;
+  white-space: nowrap;
+}
+
+.pm-view-btn:hover {
+  background: #2c7a7b;
+}
+
+.patient-management-page .table-message {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 14px;
+  color: #444;
+  font-size: 14px;
+}
+
+.patient-management-page .table-error {
+  color: #c62828;
+  border-color: #f0b4b4;
+  background: #fff5f5;
+}
+
+@media (max-width: 760px) {
+  .pm-complaint,
+  .pm-reason {
+    max-width: 140px;
+  }
+}

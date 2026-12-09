@@ -1,0 +1,218 @@
+/* ── Overlay ── */
+.eu-app.prx-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 5000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* ── Modal shell ── */
+.prx-modal {
+  background: #f0f4f8;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 860px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+
+/* ── Screen controls bar ── */
+.prx-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 12px 16px;
+  background: #2d3748;
+}
+
+.prx-print-btn {
+  background: #4caf93;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.prx-print-btn:hover { background: #3a9a7e; }
+
+.prx-close-btn {
+  background: #e53e3e;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.prx-close-btn:hover { background: #c53030; }
+
+/* ── White paper area ── */
+.prx-paper {
+  background: #ffffff;
+  padding: 36px 40px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1a202c;
+}
+
+/* ── Header ── */
+.prx-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.prx-logo {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.prx-hospital-info { flex: 1; }
+
+.prx-hospital-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.prx-hospital-sub {
+  font-size: 12px;
+  color: #4a5568;
+  margin: 2px 0;
+}
+
+.prx-divider {
+  border: none;
+  border-top: 2px solid #4caf93;
+  margin: 10px 0 16px;
+}
+
+.prx-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #4caf93;
+  text-align: center;
+  margin: 0 0 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ── Patient row ── */
+.prx-patient-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  background: #f7fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* ── Table ── */
+.prx-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.prx-table thead tr {
+  background: #4caf93;
+  color: #fff;
+}
+
+.prx-table th {
+  padding: 10px 8px;
+  font-weight: 600;
+  text-align: left;
+  border: 1px solid #38a089;
+}
+
+.prx-table td {
+  padding: 9px 8px;
+  border: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.prx-table tbody tr:nth-child(even) { background: #f7fafc; }
+.prx-table tbody tr:hover { background: #ebf8f4; }
+
+/* ── Advice ── */
+.prx-advice {
+  background: #f0fff4;
+  border-left: 4px solid #4caf93;
+  border-radius: 6px;
+  padding: 12px 16px;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.prx-advice p { margin: 6px 0 0; color: #2d3748; }
+
+/* ── Footer ── */
+.prx-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 32px;
+}
+
+.prx-sign-block {
+  text-align: center;
+  font-size: 12px;
+  color: #4a5568;
+}
+
+.prx-sign-line {
+  width: 160px;
+  border-top: 1px solid #4a5568;
+  margin-bottom: 6px;
+}
+
+/* ── Messages ── */
+.prx-msg  { text-align: center; color: #64748b; padding: 20px 0; }
+.prx-error { color: #e53935; }
+
+/* ── PRINT STYLES ── */
+@media print {
+  /* Hide everything except the printable area */
+  body > *:not(.eu-app) { display: none !important; }
+
+  .no-print { display: none !important; }
+
+  .eu-app.prx-overlay {
+    position: static !important;
+    background: none !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .prx-modal {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    background: #fff !important;
+    max-width: 100% !important;
+  }
+
+  .prx-paper {
+    padding: 20px !important;
+  }
+
+  .prx-table tbody tr:hover { background: none !important; }
+}

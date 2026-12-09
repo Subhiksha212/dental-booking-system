@@ -1,0 +1,424 @@
+/* ================= LOGIN SIGNUP SCOPED WRAPPER ================= */
+/* All styles are scoped under .login-signup-page to prevent conflicts */
+
+.login-signup-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 110px 20px 32px;
+  background: #f4f6f9;
+  box-sizing: border-box;
+}
+
+.login-signup-page body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f9;
+}
+
+/* ================= CONTAINER ================= */
+
+.login-signup-page .container {
+  min-height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .login-signup-page {
+    align-items: flex-start;
+    padding-top: 100px;
+  }
+}
+
+/* ================= CARD ================= */
+
+.login-signup-page .card {
+  width: 100%;
+  max-width: 500px;
+  padding: 50px 40px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* ================= LOGO ================= */
+
+.login-signup-page .logo-wrapper {
+  margin-bottom: 15px;
+}
+
+.login-signup-page .logo {
+  width: 380px;
+  height: 130px;
+  margin-bottom: 15px;
+}
+
+/* ================= TITLE ================= */
+
+.login-signup-page .title {
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 26px;
+}
+
+/* ================= INPUT WRAPPER ================= */
+
+.login-signup-page .input-wrapper {
+  position: relative;
+  width: 85%;
+  margin: 0 auto 14px auto;
+}
+
+/* ================= INPUTS ================= */
+
+.login-signup-page .input {
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: 0.2s ease;
+}
+
+.login-signup-page .input:focus {
+  border-color: #4caf93;
+  box-shadow: 0 0 0 2px rgba(76, 175, 147, 0.15);
+  outline: none;
+}
+
+/* ================= SHOW / HIDE PASSWORD TOGGLE ================= */
+
+.login-signup-page .password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4caf93;
+  cursor: pointer;
+  user-select: none;
+  padding: 0;
+}
+
+.login-signup-page .password-toggle:hover {
+  color: #329a7c;
+}
+
+/* input with toggle button — adds right padding so text doesn't overlap the button */
+.login-signup-page .input-with-toggle {
+  padding-right: 52px;
+}
+
+/* ================= PASSWORD HINT ================= */
+
+.login-signup-page .password-hint {
+  width: 85%;
+  margin: -6px auto 12px auto;
+  font-size: 12px;
+  color: red;
+  text-align: left;
+}
+
+/* ================= FORGOT PASSWORD ================= */
+
+.login-signup-page .forget {
+  width: 85%;
+  margin: -5px auto 15px auto;
+  text-align: right;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+}
+
+.login-signup-page .forget:hover {
+  text-decoration: underline;
+}
+
+/* ================= BUTTON ================= */
+
+.login-signup-page .btn {
+  height: 42px;
+  width: 60%;
+  margin: 18px auto 12px auto;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  display: block;
+  transition: 0.3s ease;
+}
+
+.login-signup-page .btn-primary {
+  background-color: #4caf93;
+  color: white;
+  box-shadow: 0 4px 15px rgba(76, 175, 147, 0.3);
+}
+
+.login-signup-page .btn-primary:hover {
+  background-color: #329a7c;
+  transform: translateY(-1px);
+}
+
+.login-signup-page .btn-warning {
+  background-color: #ffa500;
+  color: white;
+}
+
+.login-signup-page .btn-warning:hover {
+  background-color: #ff8c00;
+}
+
+.login-signup-page .btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.login-signup-page .btn-secondary:hover {
+  background-color: #5c636a;
+}
+
+.login-signup-page .btn-link {
+  background-color: transparent;
+  color: #4caf93;
+  text-decoration: underline;
+  box-shadow: none;
+}
+
+.login-signup-page .btn-link:hover {
+  text-decoration: none;
+}
+
+.login-signup-page .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ================= SWITCH TEXT ================= */
+
+.login-signup-page .switch-text {
+  font-size: 14px;
+  margin-top: 10px;
+  color: #444;
+}
+
+.login-signup-page .switch-text span {
+  color: #4caf93;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.login-signup-page .switch-text span:hover {
+  text-decoration: underline;
+}
+
+/* ================= PAGE ================= */
+
+.login-signup-page.page {
+  min-height: 100vh;
+  background: #f5f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= OTP SECTION ================= */
+
+.login-signup-page .otp-section {
+  margin: 20px auto;
+  text-align: center;
+}
+
+.login-signup-page .otp-inputs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-signup-page .otp-inputs.shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+.login-signup-page .otp-box {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.login-signup-page .otp-box:focus {
+  border-color: #4caf93;
+  outline: none;
+}
+
+.login-signup-page .otp-box.verified {
+  background-color: #4caf93;
+  color: white;
+  border-color: #4caf93;
+}
+
+.login-signup-page .otp-popup {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #4caf93;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  z-index: 1000;
+  font-weight: 600;
+}
+
+.login-signup-page .otp-timer {
+  font-size: 12px;
+  color: #666;
+  margin: 10px 0;
+}
+
+/* ================= PASSWORD RULES ================= */
+
+.login-signup-page .password-rules {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+  font-size: 12px;
+}
+
+.login-signup-page .password-rules span {
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.login-signup-page .password-rules .valid {
+  background: #d4edda;
+  color: #155724;
+  border-color: #c3e6cb;
+}
+
+.login-signup-page .password-rules .invalid {
+  background: #f8d7da;
+  color: #721c24;
+  border-color: #f5c6cb;
+}
+
+/* ================= PERSONAL INFO ================= */
+
+.login-signup-page .form-container {
+  max-width: 420px;
+  margin: 25px auto;
+}
+
+.login-signup-page .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.login-signup-page .row .input {
+  margin-bottom: 0;
+}
+
+.login-signup-page .country-box {
+  position: relative;
+  width: 100%;
+}
+
+.login-signup-page .country-list {
+  position: absolute;
+  top: 105%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  max-height: 160px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.login-signup-page .country-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.login-signup-page .country-item:hover {
+  background: #f0f0f0;
+}
+
+.login-signup-page .save-btn {
+  width: 70%;
+  padding: 14px;
+  background: #3aa37a;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 450;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  display: block;
+  margin: 20px auto 0;
+}
+
+.login-signup-page .save-btn:hover {
+  background: #2e8b57;
+  transform: translateY(-2px);
+}
+
+/* ================= BACK TO LOGIN ================= */
+
+.login-signup-page .back-login {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-signup-page .login-link {
+  background: none;
+  border: none;
+  color: #4caf93;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.login-signup-page .login-link:hover {
+  text-decoration: none;
+}
+
+.login-signup-page .password-error {
+  color: red;
+  font-size: 12px;
+  text-align: center;
+  margin: -10px 0 10px 0;
+}

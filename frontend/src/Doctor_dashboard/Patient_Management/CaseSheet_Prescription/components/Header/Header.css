@@ -1,0 +1,107 @@
+.header-container {
+  background-color: #fff;
+  padding: 14px 18px;
+  border-bottom: 1px solid #1f1f1f;
+  border-radius: 8px 8px 0 0;
+  position: static; /* keeps brand visible while scrolling long forms */
+  top: 0;
+  z-index: 20;
+}
+
+.header-top {
+  display: grid;
+  grid-template-columns: 74px 1fr 74px;
+  align-items: center;
+  gap: 12px;
+}
+
+.hospital-text {
+  text-align: center;
+  min-width: 0;
+}
+
+.hospital-text h2 {
+  font-size: clamp(14px, 2vw, 20px);
+  font-weight: 800;
+  margin: 0;
+  color: #1b1b1b;
+  line-height: 1.25;
+  letter-spacing: 0.2px;
+}
+
+.hospital-text p {
+  font-size: clamp(11px, 1.4vw, 13px);
+  margin: 2px 0;
+  color: #333;
+  line-height: 1.35;
+}
+
+.header-page-title {
+  margin: 8px 0 0;
+  font-size: clamp(13px, 1.7vw, 16px);
+  color: var(--primary-green, #4caf93);
+  font-weight: 700;
+}
+
+.logo-left,
+.logo-right {
+  width: 70px;
+  height: auto;
+  display: block;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .header-container {
+    padding: 12px 14px;
+  }
+
+  .header-top {
+    grid-template-columns: 60px 1fr 60px;
+    gap: 10px;
+  }
+
+  .logo-left,
+  .logo-right {
+    width: 56px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .header-container {
+    padding: 10px 10px;
+    border-radius: 0;
+  }
+
+  .header-top {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 8px;
+  }
+
+  .logo-left,
+  .logo-right {
+    width: 52px;
+  }
+
+  .hospital-text {
+    order: 2;
+  }
+
+  .logo-left {
+    order: 1;
+  }
+
+  .logo-right {
+    order: 3;
+  }
+
+  .hospital-text h2 {
+    font-size: 13px;
+  }
+
+  .hospital-text p {
+    font-size: 11px;
+  }
+}

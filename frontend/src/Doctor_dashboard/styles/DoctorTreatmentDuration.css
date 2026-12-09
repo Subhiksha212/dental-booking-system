@@ -1,0 +1,289 @@
+/* ================= SUMMARY TILES ================= */
+
+.dr-td-tiles {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.dr-td-tile {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dr-td-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+}
+
+.dr-td-tile h4 {
+  font-size: 14px;
+  font-weight: 500;
+  font-family: inherit;
+  color: #6b7280;
+  margin: 0 0 8px 0;
+}
+
+.dr-td-tile p {
+  font-size: 26px;
+  font-weight: 700;
+  font-family: inherit;
+  color: #1f2937;
+  margin: 0;
+}
+
+.dr-td-tile-teal  { color: #2f8f83 !important; }
+.dr-td-tile-green { color: #16a34a !important; }
+.dr-td-tile-amber { color: #d97706 !important; }
+.dr-td-tile-blue  { color: #2563eb !important; }
+
+/* ================= FILTER BAR ================= */
+
+.dr-td-filters {
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.dr-td-filters input,
+.dr-td-filters select {
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.dr-td-clear-btn {
+  min-width: 90px !important;
+  height: 48px;
+  background: #6b7280 !important;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+}
+
+.dr-td-clear-btn:hover {
+  background: #4b5563 !important;
+}
+
+/* ================= SECTION LABEL ================= */
+
+.dr-td-section-label {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dr-td-live-dot {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #16a34a;
+  animation: dr-td-blink 1.2s ease-in-out infinite;
+}
+
+@keyframes dr-td-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+/* ================= TABLE ================= */
+
+.dr-td-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.dr-td-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-family: inherit;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(45, 60, 80, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dr-td-table th {
+  padding: 14px 14px;
+  text-align: center;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #ffffff;
+  background: #3aa99b;
+  letter-spacing: 0.2px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+}
+
+.dr-td-table td {
+  padding: 12px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #0f1724;
+  border: 1px solid #e8eef5;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.dr-td-table tbody tr:nth-child(even) {
+  background: #fbfdfe;
+}
+
+.dr-td-table tbody tr:hover {
+  background: rgba(45, 60, 80, 0.04);
+  transition: background 150ms ease;
+}
+
+.dr-td-row-live {
+  background: #f0fdf4 !important;
+}
+
+.dr-td-row-live:hover {
+  background: #dcfce7 !important;
+  transition: background 150ms ease;
+}
+
+/* ================= TABLE CELLS ================= */
+
+.dr-td-patient-id {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 600;
+  color: #2f8f83;
+}
+
+.dr-td-patient-name {
+  font-size: 14px;
+  font-family: inherit;
+  text-align: left;
+}
+
+.dr-td-complaint {
+  font-size: 14px;
+  font-family: inherit;
+  max-width: 280px;
+  white-space: normal;
+  line-height: 1.4;
+  color: #374151;
+  text-align: left;
+}
+
+/* ================= TIME TAKEN CELL ================= */
+
+.dr-td-time-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dr-td-time-range {
+  font-size: 14px;
+  font-family: inherit;
+  color: #6b7280;
+}
+
+.dr-td-time-range em {
+  font-size: 14px;
+  font-family: inherit;
+  font-style: italic;
+  color: #16a34a;
+}
+
+/* ── live timer ── */
+.dr-td-live-timer {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #16a34a;
+}
+
+/* ── completed duration — color coded ── */
+.dr-td-dur-green {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #16a34a;
+}
+
+.dr-td-dur-orange {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #d97706;
+}
+
+.dr-td-dur-red {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #dc2626;
+}
+
+/* ================= STATUS BADGES ================= */
+
+.dr-td-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 600;
+}
+
+.dr-td-badge-live {
+  background: #fef9c3;
+  color: #a16207;
+}
+
+.dr-td-badge-done {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+/* ================= MESSAGES ================= */
+
+.dr-td-msg {
+  font-size: 14px;
+  font-family: inherit;
+  color: #6b7280;
+  padding: 16px 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1280px) {
+  .dr-td-tiles {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .dr-td-tiles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dr-td-tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .dr-td-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

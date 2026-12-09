@@ -1,0 +1,231 @@
+{
+  "cards": [
+    {
+      "title": "No of Patients",
+      "value": 48,
+      "id": "xrk_7eHwqHY"
+    },
+    {
+      "title": "New Patients",
+      "value": 12,
+      "id": "9TDP9NnwhnA"
+    },
+    {
+      "title": "Old Patients",
+      "value": 36,
+      "id": "LMirxX2ji4s"
+    },
+    {
+      "title": "Female Patients",
+      "value": 20,
+      "id": "x-mE4YXojoQ"
+    },
+    {
+      "title": "Male Patients",
+      "value": 20,
+      "id": "6dehoE8LpQQ"
+    },
+    {
+      "title": "Other Patients",
+      "value": 8,
+      "id": "caxxbOsDkTM"
+    },
+    {
+      "title": "In Patient",
+      "value": 26,
+      "id": "Oee0lHv3qyk"
+    },
+    {
+      "title": "Referred In",
+      "value": 5,
+      "id": "bcHcPIsjP30"
+    },
+    {
+      "title": "Referred Out",
+      "value": 3,
+      "id": "S4XJWTUgFTU"
+    },
+    {
+      "title": "Children",
+      "value": 100,
+      "id": "vDIrxd0U3aY"
+    },
+    {
+      "title": "CGHS",
+      "value": 16,
+      "id": "piGYDyxgnM8"
+    },
+    {
+      "title": "MLC",
+      "value": 5,
+      "id": "jEViaDHl694"
+    },
+        {
+      "title": "No of Employees",
+      "value": 10,
+      "id": "7hQ3Jx86988"
+    }
+  ],
+  "patientDistribution": [
+    {
+      "name": "New Patients",
+      "value": 60,
+      "id": "CCMoW7VN-FE"
+    },
+    {
+      "name": "Old Patients",
+      "value": 40,
+      "id": "qtteuGzOWkI"
+    }
+  ],
+  "treatmentType": [
+    {
+      "name": "Orthodontics",
+      "value": 40,
+      "id": "aaCCq-OOSx8"
+    },
+    {
+      "name": "Root Canal",
+      "value": 30,
+      "id": "9qEUVxwjTOU"
+    },
+    {
+      "name": "Implants",
+      "value": 20,
+      "id": "bR-_YTUcGuE"
+    },
+    {
+      "name": "Cleaning",
+      "value": 10,
+      "id": "fwNmYstuWd4"
+    }
+  ],
+  "genderBasis": [
+    {
+      "name": "Male",
+      "value": 50,
+      "id": "ZePuzMOXycA"
+    },
+    {
+      "name": "Female",
+      "value": 45,
+      "id": "fxAMNG0JKCc"
+    },
+    {
+      "name": "Others",
+      "value": 5,
+      "id": "vpmnJMZsdKs"
+    }
+  ],
+  "referralStatus": [
+    {
+      "name": "Referred in",
+      "value": 30,
+      "id": "epDbgpeRxf0"
+    },
+    {
+      "name": "Direct Walk-in",
+      "value": 55,
+      "id": "VU4wqJwggeo"
+    },
+    {
+      "name": "Referred out",
+      "value": 15,
+      "id": "VU4wqJwggsd"
+    }
+  ],
+  "categoryData": [
+    {
+      "title": "Children",
+      "value": 100,
+      "id": "EjFp3sfafpk"
+    },
+    {
+      "title": "CGHS",
+      "value": 16,
+      "id": "12FOL1c6tcc"
+    },
+    {
+      "title": "In Patient",
+      "value": 26,
+      "id": "QbxoY2GNny8"
+    },
+    {
+      "title": "MLC",
+      "value": 5,
+      "id": "_BlUtdxE5eA"
+    },
+    {
+      "title": "General",
+      "value": 10,
+      "id": "gfuahfkjvsi"
+    }
+  ],
+  "monthlyPatients": [
+    {
+      "month": "January",
+      "patients": 120,
+      "id": "ruGZ3d2xAsM"
+    },
+    {
+      "month": "February",
+      "patients": 150,
+      "id": "CIuz1dabdl0"
+    },
+    {
+      "month": "March",
+      "patients": 110,
+      "id": "dWdGm3L7ZJ4"
+    },
+    {
+      "month": "April",
+      "patients": 95,
+      "id": "5GuAhR7PNEY"
+    },
+    {
+      "month": "May",
+      "patients": 140,
+      "id": "w6UgbNBGGjw"
+    },
+    {
+      "month": "June",
+      "patients": 180,
+      "id": "BTyAFaGM3pI"
+    },
+    {
+      "month": "July",
+      "patients": 165,
+      "id": "60VaURiikPc"
+    },
+    {
+      "month": "August",
+      "patients": 170,
+      "id": "J6R_S96xcJ4"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. John Smith",
+      "empId": "D001",
+      "designation": "Senior Doctor",
+      "department": "endodontics",
+      "specialization": "Heart Specialist",
+      "role": "Consultant",
+      "phoneNumber": "9876543211",
+      "mailId": "johnsmith@gmail.com",
+      "id": "1"
+    },
+    {
+      "name": "kirutiga",
+      "empId": "003",
+      "designation": "Senior Doctor",
+      "department": "dentistry",
+      "specialization": "pallu pudingii",
+      "role": "summa",
+      "phoneNumber": "6382052724",
+      "mailId": "kiru@gmail.com",
+      "id": "v6kTXLKpvhA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

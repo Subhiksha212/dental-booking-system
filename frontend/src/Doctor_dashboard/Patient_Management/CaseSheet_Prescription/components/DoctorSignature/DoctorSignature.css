@@ -1,0 +1,106 @@
+.doctor-signature {
+  padding: 20px 20px;
+}
+
+.signature-line-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end; /* keep signature aligned to bottom-right */
+  gap: 24px;
+  margin-top: 40px;
+  margin-right: 20px;
+}
+
+/* LEFT SIDE */
+.referral-block {
+  flex: 1;
+  max-width: 420px;
+
+  /* reserve space so adding/removing referral input doesn't move signature */
+  min-height: 210px;
+}
+
+.referral-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gray-text);
+  cursor: pointer;
+}
+
+/* spacing between date input and Referred Out */
+.referral-input + .referral-checkbox-label {
+  margin-top: 12px;
+}
+
+.referral-checkbox-label input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--primary-green);
+}
+
+.referral-input {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: var(--font-family);
+  color: var(--black);
+  background: var(--white);
+}
+
+.referral-input:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: var(--focus-ring);
+}
+
+/* RIGHT SIDE */
+.signature-placeholder {
+  text-align: right;
+  min-width: 280px;
+  align-self: flex-end; /* force right-bottom */
+}
+
+.signature-line {
+  width: 100%;
+  height: 1px;
+  background: var(--gray-text);
+  margin-bottom: 8px;
+}
+
+.signature-label {
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gray-text);
+  text-align: right;
+  margin: 0;
+  line-height: 1.5;
+  padding-right: 4px;
+}
+
+@media (max-width: 768px) {
+  .signature-line-area {
+    flex-direction: column;
+    align-items: stretch;
+    margin-right: 0;
+  }
+
+  .referral-block {
+    max-width: 100%;
+    min-height: unset; /* natural flow on mobile */
+  }
+
+  .signature-placeholder {
+    margin-top: 12px;
+    margin-left: auto;
+    max-width: 320px;
+    align-self: auto;
+  }
+}

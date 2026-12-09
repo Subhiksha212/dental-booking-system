@@ -1,0 +1,16 @@
+.occlusion-section .voice-input textarea {
+  min-height: 100px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  resize: vertical;
+}
+
+.occlusion-section .voice-input textarea:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 2px var(--primary-green-lighter);
+}

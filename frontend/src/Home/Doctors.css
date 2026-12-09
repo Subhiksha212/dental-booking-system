@@ -1,0 +1,169 @@
+/* SECTION */
+.doctors-section {
+  padding: 90px 20px;
+  background: #f5f9f8;
+  text-align: center;
+}
+
+/* TITLE */
+.doctors-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #2f6f67;
+  margin-bottom: 70px;
+  position: relative;
+}
+
+/* Small decorative line under title */
+.doctors-title::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: #2f8f83;
+  display: block;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+/* GRID LAYOUT */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* CARD */
+.doctor-card {
+  background: #ffffff;
+  padding: 40px 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle green top accent */
+.doctor-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: #2f8f83;
+}
+
+/* Hover effect */
+.doctor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE CONTAINER */
+.doctor-image {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 25px auto;
+  border-radius: 50%;
+  background: #eaf4f3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 4px solid #f5f9f8;
+}
+
+/* IMAGE */
+.doctor-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* NAME */
+.doctor-name {
+  font-size: 21px;
+  font-weight: 600;
+  color: #243746;
+  margin-bottom: 10px;
+}
+
+/* DIVIDER */
+.divider {
+  width: 60%;
+  height: 2px;
+  background: #d9e7e5;
+  margin: 12px auto 18px auto;
+}
+
+/* DESIGNATION */
+.doctor-designation {
+  font-size: 16px;
+  color: #2f8f83;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+/* EXPERIENCE BADGE */
+.experience-badge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #2f8f83;
+  color: white;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+@media (max-width: 1024px) {
+  .doctors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .doctors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctors-title {
+    font-size: 32px;
+  }
+
+  .doctor-card {
+    padding: 30px 20px;
+  }
+}
+/* Wrapper for arrows + grid */
+.doctors-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* Arrow Buttons */
+.arrow {
+  background: #ffffff;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.arrow:hover {
+  background: #2f8f83;
+  color: white;
+}

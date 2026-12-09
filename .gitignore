@@ -1,0 +1,12 @@
+.codex
+backend/node_modules/
+backend/.env
+backend/db_backups/
+backend/qa-server.log
+backend/qa-server-err.log
+backend/qa-server.pid
+frontend/frontend-dev.log
+frontend/frontend-dev-err.log
+frontend/frontend-dev.pid
+frontend/build_output.log
+frontend/build/

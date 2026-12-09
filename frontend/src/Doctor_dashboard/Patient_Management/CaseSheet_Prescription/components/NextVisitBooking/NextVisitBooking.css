@@ -1,0 +1,334 @@
+/* ── Trigger area inside page 3 ── */
+.nv-section {
+  padding: 24px;
+  background: var(--white);
+  margin-bottom: 2px;
+}
+
+.nv-schedule-btn {
+  padding: 10px 22px;
+  background: var(--primary-green);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.2s, transform 0.2s;
+}
+
+.nv-schedule-btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.nv-booked-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nv-booked-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary-green);
+}
+
+.nv-booked-slot {
+  font-weight: 400;
+  color: var(--black);
+}
+
+.nv-change-btn {
+  padding: 6px 16px;
+  background: transparent;
+  border: 1.5px solid var(--primary-green);
+  border-radius: var(--radius-sm);
+  color: var(--primary-green);
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.nv-change-btn:hover {
+  background: var(--primary-green-lighter);
+}
+
+.nv-empty {
+  color: var(--gray-text);
+  font-size: 14px;
+}
+
+/* ── Modal overlay ── */
+.nv-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 22, 28, 0.52);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  animation: nv-fade-in 0.18s ease;
+}
+
+@keyframes nv-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.nv-modal {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 28px 28px;
+  width: 100%;
+  max-width: 780px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.2);
+  position: relative;
+  animation: nv-rise 0.22s ease;
+}
+
+@keyframes nv-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+.nv-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: var(--gray-text);
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+
+.nv-close-btn:hover {
+  background: var(--gray-light);
+}
+
+.nv-modal-title {
+  font-family: var(--font-family);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary-green);
+  margin-bottom: 24px;
+}
+
+/* ── Date picker ── */
+.nv-date-group {
+  margin-bottom: 24px;
+}
+
+.nv-label {
+  display: block;
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-text);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.nv-date-input {
+  padding: 10px 14px;
+  border: 1.5px solid var(--gray-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: 15px;
+  color: var(--black);
+  background: #fff;
+  width: 220px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.nv-date-input:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: var(--focus-ring);
+}
+
+/* ── Slot header + legend ── */
+.nv-slot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.nv-slot-title {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.nv-legend {
+  display: flex;
+  gap: 16px;
+  font-family: var(--font-family);
+  font-size: 12px;
+  color: var(--gray-text);
+}
+
+.nv-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nv-dot {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+}
+
+.nv-dot-free   { background: var(--primary-green); }
+.nv-dot-booked { background: #ccc; }
+
+/* ── Slot grid ── */
+.nv-slot-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.nv-slot {
+  padding: 12px 6px;
+  border: 1px solid rgba(76, 175, 147, 0.25);
+  background: linear-gradient(155deg, rgba(224, 243, 238, 0.96), rgba(247, 253, 251, 0.96));
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nv-slot:not(.nv-slot-disabled):hover {
+  border-color: var(--primary-green);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(37, 93, 79, 0.16);
+}
+
+.nv-slot-selected {
+  background: linear-gradient(145deg, #4caf93, #3f8f7a) !important;
+  color: #fff !important;
+  border-color: var(--primary-green) !important;
+  box-shadow: 0 10px 20px rgba(46, 123, 104, 0.3);
+  transform: translateY(-2px);
+}
+
+.nv-slot-disabled {
+  background: #e8e8e8 !important;
+  color: #aaa !important;
+  border-color: #ddd !important;
+  cursor: not-allowed !important;
+  opacity: 0.75;
+}
+
+.nv-slot-disabled:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* ── Selected info banner ── */
+.nv-selected-info {
+  background: #dcefed;
+  border-left: 4px solid var(--primary-green);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.nv-selected-info strong {
+  color: var(--primary-green);
+}
+
+.nv-loading {
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: var(--gray-text);
+  margin-bottom: 20px;
+}
+
+/* ── Modal action buttons ── */
+.nv-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.nv-btn {
+  padding: 10px 26px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  border: none;
+}
+
+.nv-btn-cancel {
+  background: #f0f3f5;
+  color: #333;
+  border: 1px solid #d0d8e0;
+}
+
+.nv-btn-cancel:hover {
+  background: #e2e8ee;
+}
+
+.nv-btn-confirm {
+  background: var(--primary-green);
+  color: #fff;
+}
+
+.nv-btn-confirm:hover:not(:disabled) {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(76, 175, 147, 0.3);
+}
+
+.nv-btn-confirm:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .nv-slot-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nv-modal {
+    padding: 24px 16px 20px;
+  }
+
+  .nv-slot-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

@@ -1,0 +1,27 @@
+.allergy-section .allergy-details {
+  margin-top: 16px;
+}
+
+.allergy-section .allergy-details label {
+  display: block;
+  font-size: 13px;
+  color: var(--gray-text);
+  font-style: italic;
+  margin-bottom: 6px;
+}
+
+.allergy-section textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  resize: vertical;
+}
+
+.allergy-section textarea:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 2px var(--primary-green-lighter);
+}

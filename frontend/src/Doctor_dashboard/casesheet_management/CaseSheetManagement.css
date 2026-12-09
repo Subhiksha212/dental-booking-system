@@ -1,0 +1,390 @@
+/* Outer layout container aligned to the right of the sidebar (no extra margin needed) */
+.doctor-case-sheet-container {
+  width: 100%;
+  padding: 1.5rem;
+  background: transparent;
+  font-family: Inter, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Header styling */
+.case-sheet-header {
+  margin: 0 0 1.5rem 0;
+}
+
+.case-sheet-header h1 {
+  color: var(--primary-dark);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Table wrapper with overflow auto (only triggers if screen size is extremely small) */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Main table styles (fits 100% width, no min-width scroll forcing) */
+.case-sheet-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(45, 60, 80, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Table headers - centered and bordered */
+.case-sheet-table thead th {
+  text-align: center;
+  padding: 16px 14px;
+  font-size: 0.95rem;
+  color: #ffffff;
+  background: #3aa99b;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+}
+
+/* Table body cells - centered with light borders */
+.case-sheet-table tbody td {
+  padding: 14px 14px;
+  font-size: 0.93rem;
+  color: #0f1724;
+  border: 1px solid #e8eef5;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.case-sheet-table tbody tr:nth-child(even) {
+  background: #fbfdfe;
+}
+
+.case-sheet-table tbody tr:hover {
+  background: rgba(45, 60, 80, 0.04);
+  transition: background 150ms ease;
+}
+
+/* Cell-specific widths and alignments for clean layout */
+.cell-sno {
+  width: 60px;
+  font-weight: 600;
+  color: var(--muted);
+  text-align: center;
+}
+
+.cell-doctor {
+  min-width: 120px;
+  text-align: left !important;
+}
+
+.cell-patient-id {
+  width: 90px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.cell-patient-name {
+  min-width: 130px;
+  text-align: left !important;
+}
+
+.cell-date {
+  width: 110px;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.cell-complaint {
+  min-width: 130px;
+  text-align: left !important;
+}
+
+.cell-treatment {
+  min-width: 130px;
+  text-align: left !important;
+}
+
+.cell-status {
+  width: 140px;
+  padding: 12px 10px;
+  text-align: center;
+}
+
+.cell-action {
+  padding: 12px 10px;
+  text-align: center;
+}
+
+.prescription-view-btn {
+  background: #2f8f83;
+  color: #ffffff;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.prescription-view-btn:hover {
+  background: #24756b;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+/* Patient ID Link */
+.patient-id-link {
+  color: var(--primary);
+  cursor: pointer;
+  text-decoration: underline;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.patient-id-link:hover {
+  color: var(--primary-dark);
+}
+
+/* Status Badges - styling and color matching */
+.status-badge {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  border: 1.5px solid;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  width: 110px;
+}
+
+/* Status Waiting - Yellow */
+.status-waiting {
+  background-color: #fff3cd;
+  color: #856404;
+  border-color: #F4B400;
+}
+
+/* Status Approved - Green */
+.status-approved {
+  background-color: #d4edda;
+  color: #155724;
+  border-color: #4caf50;
+}
+
+/* Status Redo - Red */
+.status-redo {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-color: #dc3545;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.status-redo:hover {
+  background-color: #f5c6cb;
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(220, 53, 69, 0.2);
+}
+
+/* --- Namespaced Redo Request Modal --- */
+
+.casesheet-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  animation: casesheet-fadeIn 200ms ease;
+}
+
+@keyframes casesheet-fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.casesheet-modal-content {
+  background: #ffffff !important;
+  padding: 24px;
+  width: 440px; /* Centered, small, neat width */
+  max-width: 90%;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  animation: casesheet-slideUp 250ms ease;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+@keyframes casesheet-slideUp {
+  from { transform: translateY(15px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.casesheet-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e8eef5;
+}
+
+.casesheet-modal-header h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin: 0;
+}
+
+.casesheet-modal-body {
+  margin-bottom: 24px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.casesheet-redo-reason {
+  color: #4a5568;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.casesheet-redo-reason p {
+  margin: 0 0 8px 0;
+}
+
+.casesheet-redo-reason p:last-child {
+  margin-bottom: 0;
+}
+
+.casesheet-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.casesheet-close-button {
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 8px 24px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+.casesheet-close-button:hover {
+  background-color: var(--primary-dark);
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 980px) {
+  .doctor-case-sheet-container {
+    padding: 0.75rem;
+  }
+
+  .case-sheet-table thead th {
+    padding: 12px 10px;
+    font-size: 0.9rem;
+  }
+
+  .case-sheet-table tbody td {
+    padding: 10px 10px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .case-sheet-header h1 {
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .case-sheet-table thead th {
+    padding: 10px 8px;
+    font-size: 0.8rem;
+  }
+
+  .case-sheet-table tbody td {
+    padding: 8px 8px;
+    font-size: 0.8rem;
+  }
+
+  .status-badge {
+    padding: 6px 10px;
+    font-size: 0.75rem;
+  }
+
+  .casesheet-modal-content {
+    padding: 20px;
+    width: 90vw;
+  }
+
+  .casesheet-modal-footer {
+    padding: 16px 0 0 0;
+  }
+
+  .casesheet-close-button {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Scrollbar Styling */
+.table-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+  background-color: var(--primary);
+  border-radius: 3px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary-dark);
+}
+
+.casesheet-modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.casesheet-modal-body::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+.casesheet-modal-body::-webkit-scrollbar-thumb {
+  background-color: var(--primary);
+  border-radius: 3px;
+}
+
+.casesheet-modal-body::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary-dark);
+}

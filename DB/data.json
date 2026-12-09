@@ -1,0 +1,350 @@
+{
+  "patients_details": [
+    {
+      "id": "4171",
+      "firstName": "kanna",
+      "lastName": "R",
+      "phone": "2373828302",
+      "email": "kanna@gmail.com",
+      "password": "Kanna@12",
+      "createdAt": "2026-03-05T18:03:03.752Z",
+      "gender": "Male",
+      "dob": "2006-03-11",
+      "address": {
+        "doorNo": "12",
+        "street": "Rajan street",
+        "city": "Trichy",
+        "state": "Tamilnadu",
+        "postalCode": "",
+        "country": "India"
+      }
+    },
+    {
+      "id": "4172",
+      "firstName": "jeevan",
+      "lastName": "ang",
+      "phone": "9443313854",
+      "email": "ang@gmail.com",
+      "password": "1234abAB",
+      "createdAt": "2026-03-11T05:01:10.362Z",
+      "gender": "Male",
+      "dob": "1980-12-15",
+      "address": {
+        "doorNo": "1",
+        "street": "tn nagar",
+        "city": "trichy",
+        "state": "tnamil",
+        "postalCode": "620013",
+        "country": "india"
+      }
+    },
+    {
+      "id": "4173",
+      "firstName": "joe",
+      "lastName": "j",
+      "phone": "1234567890",
+      "email": "joe@gmail.com",
+      "password": "Jo123456",
+      "createdAt": "2026-03-17T04:26:00.217Z",
+      "gender": "Male",
+      "dob": "2010-02-09",
+      "address": {
+        "doorNo": "1",
+        "street": "tn nagar",
+        "city": "Coimbatore",
+        "state": "Tamilnadu",
+        "postalCode": "620013",
+        "country": "india"
+      }
+    },
+    {
+      "id": "4174",
+      "firstName": "jo",
+      "lastName": "",
+      "phone": "123456789",
+      "email": "joee@gmail.com",
+      "password": "Jo123456",
+      "createdAt": "2026-03-17T06:35:38.377Z",
+      "gender": "Male",
+      "dob": "2016-06-10",
+      "address": {
+        "doorNo": "1",
+        "street": "tn nagar",
+        "city": "Coimbatore",
+        "state": "Tamilnadu",
+        "postalCode": "620013",
+        "country": "India"
+      }
+    },
+    {
+      "id": "4175",
+      "firstName": "Admin",
+      "lastName": "",
+      "phone": "231434223434",
+      "email": "admin@gmail.com",
+      "password": "Admin@12",
+      "createdAt": "2026-03-18T05:01:25.432Z",
+      "gender": "Male",
+      "dob": "2014-06-05",
+      "address": {
+        "doorNo": "",
+        "street": "",
+        "city": "",
+        "state": "",
+        "postalCode": "",
+        "country": ""
+      }
+    },
+    {
+      "id": "E1TjNfd7XDM",
+      "firstName": "sangeeth",
+      "lastName": "E",
+      "phone": "1234567889",
+      "email": "sangeeh@gmail.com",
+      "password": "Hello123",
+      "createdAt": "2026-04-16T08:17:33.375Z"
+    },
+    {
+      "id": "Hz0gQOWvt-M",
+      "firstName": "Preethi",
+      "lastName": "",
+      "phone": "9080776587",
+      "email": "preethi12@gmail.com",
+      "password": "Preethi@12",
+      "createdAt": "2026-06-04T10:47:07.203Z",
+      "gender": "Female",
+      "dob": "2006-07-12",
+      "address": {
+        "doorNo": "13",
+        "street": "Gandhi street",
+        "city": "Trichy",
+        "state": "Tamilnadu",
+        "postalCode": "",
+        "country": "India"
+      }
+    }
+  ],
+  "doctors": [
+  {
+    "doctorId": "D001",
+    "doctorName": "Dr. A. Kumar",
+    "email": "kumar@gmail.com",
+    "password": "Doctor123",
+    "department": "Oral Surgery"
+  },
+  {
+    "doctorId": "D002",
+    "doctorName": "Dr. S. Mehta",
+    "email": "mehta@srm.com",
+    "password": "Doctor123",
+    "department": "Periodontics"
+  },
+  {
+    "doctorId": "D003",
+    "doctorName": "Dr. R. Iyer",
+    "email": "iyer@srm.com",
+    "password": "Doctor123",
+    "department": "Endodontics"
+  } 
+  ],
+  "casesheets": [
+    {
+      "sno": 1,
+      "doctorName": "Dr. A. Kumar",
+      "patientId": "4171",
+      "patientName": "kanna R",
+      "dateOfVisit": "2026-04-01",
+      "chiefComplaint": "Toothache",
+      "treatmentPlan": "RCT - Root canal treatment",
+      "caseSheetId": "CS001",
+      "prescriptionId": "RX001",
+      "id": "rUiI3B8hBgU",
+      "rejectReason": "jskbjviajc.; zasokf a0ivj avpoaddkfpwb fh",
+      "rejected": true,
+      "status": "Approved"
+    },
+    {
+      "sno": 2,
+      "doctorName": "Dr. S. Mehta",
+      "patientId": "4172",
+      "patientName": "jeevan ang",
+      "dateOfVisit": "2026-03-28",
+      "chiefComplaint": "Swollen gums",
+      "treatmentPlan": "Scaling and polishing",
+      "caseSheetId": "CS002",
+      "prescriptionId": "RX002",
+      "id": "lbzXcITJpAw"
+    },
+    {
+      "sno": 3,
+      "doctorName": "Dr. R. Iyer",
+      "patientId": "4173",
+      "patientName": "joe j",
+      "dateOfVisit": "2026-02-14",
+      "chiefComplaint": "Broken filling",
+      "treatmentPlan": "Filling replacement",
+      "caseSheetId": "CS003",
+      "prescriptionId": "RX003",
+      "id": "DTWJuKzLR-E"
+    }
+  ],
+  "appointments": [
+    {
+      "patientId": "4173",
+      "name": "joe j",
+      "date": "2026-03-18",
+      "slot": "10:00 AM – 10:15 AM",
+      "complaints": [
+        "Bleeding Gums"
+      ],
+      "status": "Pending",
+      "bookedAt": "2026-03-17T04:29:34.034Z",
+      "id": "5"
+    },
+    {
+      "patientId": "4174",
+      "name": "jo",
+      "date": "2026-03-17",
+      "slot": "2:05 PM – 2:20 PM",
+      "complaints": [
+        "Tooth Pain"
+      ],
+      "status": "Pending",
+      "bookedAt": "2026-03-17T07:05:18.391Z",
+      "id": "7"
+    },
+    {
+      "patientId": "4171",
+      "name": "kanna R",
+      "date": "2026-04-09",
+      "slot": "9:30 AM – 9:45 AM",
+      "complaints": [
+        "Tooth Pain",
+        "Missing Tooth"
+      ],
+      "status": "Pending",
+      "bookedAt": "2026-04-08T15:14:03.904Z",
+      "id": "8"
+    },
+    {
+      "patientId": "4171",
+      "name": "kanna R",
+      "date": "2026-06-01",
+      "slot": "10:15 AM – 10:30 AM",
+      "complaints": [
+        "Tooth Pain",
+        "Tooth Decay / Cavity"
+      ],
+      "status": "Pending Doctor Approval",
+      "bookedAt": "2026-05-31T07:16:41.142Z",
+      "id": "XXpGIDrIQog"
+    },
+    {
+      "patientId": "4171",
+      "name": "kanna R",
+      "date": "2026-06-05",
+      "slot": "10:15 AM – 10:30 AM",
+      "complaints": [
+        "Tooth Pain",
+        "Impacted Tooth"
+      ],
+      "status": "Pending Doctor Approval",
+      "bookedAt": "2026-06-04T06:19:32.646Z",
+      "id": "ll65pkyMEUI"
+    },
+    {
+      "patientId": "4171",
+      "name": "kanna R",
+      "date": "2026-06-06",
+      "slot": "10:15 AM – 10:30 AM",
+      "complaints": [
+        "Teething Issues"
+      ],
+      "status": "Pending Doctor Approval",
+      "bookedAt": "2026-06-04T10:42:50.228Z",
+      "id": "CBZVSMzPpUs"
+    },
+    {
+      "patientId": "Hz0gQOWvt-M",
+      "name": "Preethi",
+      "date": "2026-06-07",
+      "slot": "11:50 AM – 12:05 PM",
+      "complaints": [
+        "Tooth Pain"
+      ],
+      "status": "Completed",
+      "bookedAt": "2026-06-04T10:48:49.318Z",
+      "id": "GZIUOiWbk0g"
+    }
+  ],
+  "otps": [
+    {
+      "id": "otp1",
+      "email": "arun@gmail.com",
+      "otp": "123456"
+    }
+  ],
+  "DoctorCasesheets": [
+    {
+      "id": 1,
+      "sno": 1,
+      "doctorName": "Dr. A Kumar",
+      "patientId": "4171",
+      "patientName": "Kanna R",
+      "dateOfVisit": "2026-04-01",
+      "chiefComplaint": "Toothache",
+      "treatmentPlan": "RCT - Root Canal Treatment",
+      "status": "Approved",
+      "redoReason": ""
+    },
+    {
+      "id": 2,
+      "sno": 2,
+      "doctorName": "Dr. A Kumar",
+      "patientId": "4172",
+      "patientName": "Jeevan Ang",
+      "dateOfVisit": "2026-03-28",
+      "chiefComplaint": "Swollen Gums",
+      "treatmentPlan": "Scaling and Polishing",
+      "status": "Waiting",
+      "redoReason": ""
+    },
+    {
+      "id": 3,
+      "sno": 3,
+      "doctorName": "Dr. A Kumar",
+      "patientId": "4173",
+      "patientName": "Joe J",
+      "dateOfVisit": "2026-02-14",
+      "chiefComplaint": "Broken Filling",
+      "treatmentPlan": "Filling Replacement",
+      "status": "Redo",
+      "redoReason": "Treatment plan not authorised.\nPlease attach X-ray report.\nUpdate diagnosis notes."
+    },
+    {
+      "id": 4,
+      "sno": 4,
+      "doctorName": "Dr. A Kumar",
+      "patientId": "4174",
+      "patientName": "Raj Kumar",
+      "dateOfVisit": "2026-04-05",
+      "chiefComplaint": "Cavity",
+      "treatmentPlan": "Composite Filling",
+      "status": "Approved",
+      "redoReason": ""
+    },
+    {
+      "id": 5,
+      "sno": 5,
+      "doctorName": "Dr. A Kumar",
+      "patientId": "4175",
+      "patientName": "Priya Sharma",
+      "dateOfVisit": "2026-04-03",
+      "chiefComplaint": "Misalignment",
+      "treatmentPlan": "Orthodontic Assessment",
+      "status": "Waiting",
+      "redoReason": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

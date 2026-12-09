@@ -1,0 +1,124 @@
+/* ================= PATIENT PORTAL NAVBAR — scoped under .eu-app ================= */
+
+.eu-app .navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  z-index: 1000;
+
+  background: #DCEFED;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+}
+
+.eu-app .nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.eu-app .nav-logo {
+  height: 45px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.eu-app .nav-center {
+  flex: 1;
+}
+
+.eu-app .nav-right {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  gap: 20px;
+  margin-right: 10px;
+}
+
+.eu-app .user-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.eu-app .user-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.eu-app .user-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.3;
+}
+
+.eu-app .user-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.eu-app .user-id {
+  font-size: 14px;
+  font-weight: 500;
+  color: #475569;
+  margin: 0;
+}
+
+.eu-app .back-btn {
+  padding: 7px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4caf93;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.eu-app .back-btn:hover {
+  background-color: #3d967f;
+}
+
+.eu-app .logout-link,
+.eu-app .logout-btn {
+  color: #ff4d4d;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.eu-app .logout-link:hover,
+.eu-app .logout-btn:hover {
+  text-decoration: underline;
+}
+
+.eu-app .eu-row {
+  display: flex;
+  align-items: center;
+}
+
+.eu-app .eu-label {
+  width: 60px;
+  font-weight: bold;
+}
+
+.eu-app .eu-value {
+  margin-left: 5px;
+}

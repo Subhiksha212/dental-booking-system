@@ -1,0 +1,373 @@
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2f8f83;
+  margin-bottom: 25px;
+  margin-top: 0;
+}
+
+.filter-section {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  margin-bottom: 25px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 150px;
+}
+
+.filter-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.filter-input {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+  background: #ffffff;
+  color: #333;
+}
+
+.filter-input:focus {
+  outline: none;
+  border-color: #2f8f83;
+  box-shadow: 0 0 0 3px rgba(47, 143, 131, 0.1);
+}
+
+.search-button {
+  background: #2f8f83;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  white-space: nowrap;
+}
+
+.search-button:hover {
+  background: #267971;
+}
+
+.search-button:active {
+  background: #1f5c54;
+}
+
+.table-container {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  overflow-x: auto;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.patients-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.patients-table thead {
+  background: #f5f5f5;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.patients-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  white-space: nowrap;
+}
+
+.patients-table th input[type="checkbox"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  accent-color: #2f8f83;
+}
+
+.patients-table td {
+  padding: 15px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #555;
+}
+
+.patients-table td input[type="checkbox"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  accent-color: #2f8f83;
+}
+
+.patients-table tbody tr:hover {
+  background: #f9f9f9;
+  transition: background 0.2s ease;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffc107;
+}
+
+.status-completed {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #28a745;
+}
+
+.transfer-button {
+  background: #2f8f83;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  display: inline-block;
+}
+
+.transfer-button:hover {
+  background: #267971;
+}
+
+.transfer-button:active {
+  background: #1f5c54;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Modal Content */
+.modal-content {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-width: 520px;
+  width: 95%;
+  position: relative;
+  z-index: 1001;
+  overflow: hidden;
+}
+
+/* Modal Header */
+.modal-content h2 {
+  margin: 0;
+  padding: 24px 30px;
+  background: linear-gradient(135deg, #2f8f83, #3aa99b);
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+/* Modal Body - Two Column Layout */
+.confirmation-details {
+  padding: 30px;
+  background: #ffffff;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px 40px;
+}
+
+.confirmation-details p {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  font-size: 15px;
+  color: #333;
+  text-align: left;
+}
+
+.confirmation-details strong {
+  color: #2f8f83;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+}
+
+.confirmation-details span {
+  color: #444;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+/* Modal Footer */
+.modal-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding: 0 30px 24px 30px;
+  background: #ffffff;
+}
+
+.cancel-button,
+.confirm-button {
+  padding: 11px 28px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 100px;
+  text-align: center;
+}
+
+.cancel-button {
+  background: #f0f0f0;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.cancel-button:hover {
+  background: #e8e8e8;
+  border-color: #bbb;
+}
+
+.cancel-button:active {
+  background: #ddd;
+}
+
+.confirm-button {
+  background: #2f8f83;
+  color: white;
+  border: none;
+}
+
+.confirm-button:hover {
+  background: #267971;
+  box-shadow: 0 4px 12px rgba(47, 143, 131, 0.3);
+}
+
+.confirm-button:active {
+  background: #1f5c54;
+}
+
+@media (max-width: 1024px) {
+  .filter-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    min-width: 100%;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .transfer-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .filter-section {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .patients-table {
+    font-size: 12px;
+  }
+
+  .patients-table th,
+  .patients-table td {
+    padding: 10px;
+  }
+
+  .modal-content {
+    max-width: 90vw;
+    border-radius: 10px;
+  }
+
+  .modal-content h2 {
+    padding: 20px 24px;
+    font-size: 20px;
+  }
+
+  .confirmation-details {
+    padding: 24px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .confirmation-details p {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .confirmation-details strong {
+    font-size: 11px;
+    min-width: 110px;
+  }
+
+  .confirmation-details span {
+    font-size: 14px;
+  }
+
+  .modal-buttons {
+    flex-direction: column-reverse;
+    gap: 10px;
+    padding: 0 24px 20px 24px;
+  }
+
+  .cancel-button,
+  .confirm-button {
+    width: 100%;
+    min-width: unset;
+  }
+}

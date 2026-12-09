@@ -1,0 +1,499 @@
+/* body and img kept global — minimal and safe */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ================= DASHBOARD WRAPPER ================= */
+.eu-app .dashboard-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(to right, #f8fbff, #eef5fb);
+}
+
+/* ================= DASHBOARD LAYOUT ================= */
+.eu-app .dashboard-layout {
+  display: flex;
+  min-height: calc(100vh - 80px);
+}
+
+/* ================= SIDEBAR ================= */
+.eu-app .sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 270px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-right: 1px solid #e5e5e5;
+  border-radius: 15px;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 100;
+}
+
+.eu-app .eu-logo-image {
+  width: 100%;
+  max-width: 140px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.eu-app .sidebar-title {
+  background: linear-gradient(135deg, #2f8f83, #3aa99b);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  cursor: default;
+  display: block;
+}
+
+.eu-app .sidebar-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 20px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e4e4e4;
+  background: #fafafa;
+}
+
+.eu-app .eu-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2f8f83, #3aa99b);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.eu-app .sidebar-profile h3 {
+  font-size: 15px;
+  margin: 0;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.eu-app .sidebar-profile p {
+  font-size: 12px;
+  color: #777;
+  margin: 2px 0 0;
+}
+
+.eu-app .sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.eu-app .sidebar-menu .menu-item {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #444;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.eu-app .sidebar-menu .menu-item:hover {
+  background: #eef6f5;
+  color: #2f8f83;
+  transform: translateX(4px);
+}
+
+.eu-app .sidebar-menu .menu-item.active {
+  background: #2f8f83;
+  color: white;
+  font-weight: 600;
+}
+
+.eu-app .eu-logout-btn {
+  background: linear-gradient(135deg, #2f8f83, #3aa99b);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: opacity 0.2s;
+}
+
+.eu-app .eu-logout-btn:hover {
+  opacity: 0.9;
+}
+
+/* ================= CONTENT ================= */
+.eu-app .dashboard-content {
+  flex: 1;
+  padding: 40px;
+  margin-left: 270px;
+  margin-top: 70px;
+  min-height: calc(100vh - 70px);
+  box-sizing: border-box;
+}
+
+/* ================= SECTION HEADER ================= */
+.eu-app .section-header {
+  margin-bottom: 28px;
+}
+
+.eu-app .section-header h2 {
+  margin: 0;
+  font-size: 32px;
+  color: #0f172a;
+}
+
+.eu-app .section-header p {
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+/* ================= DETAILS CARD ================= */
+.eu-app .details-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 24px;
+  max-width: 850px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.eu-app .detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 0;
+  border-bottom: 1px solid #e2e8f0;
+  gap: 20px;
+}
+
+.eu-app .detail-row:last-child {
+  border-bottom: none;
+}
+
+.eu-app .detail-row label {
+  display: block;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.eu-app .detail-row p {
+  margin: 0;
+  font-size: 18px;
+  color: #0f172a;
+  font-weight: 500;
+}
+
+/* ================= INPUT ================= */
+.eu-app .input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+  margin-top: 12px;
+}
+
+.eu-app .input:focus {
+  outline: none;
+  border-color: #4caf93;
+  box-shadow: 0 0 0 4px rgba(76, 175, 147, 0.2);
+}
+
+/* ================= BUTTONS ================= */
+.eu-app .btn-small,
+.eu-app .btn-primary-modern,
+.eu-app .btn-save,
+.eu-app .btn-cancel,
+.eu-app .btn-resend {
+  min-width: 130px;
+  height: 48px;
+  padding: 0 20px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.eu-app .btn-small,
+.eu-app .btn-primary-modern,
+.eu-app .btn-save {
+  background: linear-gradient(135deg, #4caf93, #43a047);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(76, 175, 147, 0.3);
+}
+
+.eu-app .btn-small:hover,
+.eu-app .btn-primary-modern:hover,
+.eu-app .btn-save:hover {
+  transform: translateY(-2px);
+}
+
+.eu-app .btn-save:disabled {
+  background: #4caf93;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.eu-app .btn-cancel {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.eu-app .btn-cancel:hover {
+  background: #d1d5db;
+}
+
+.eu-app .btn-resend {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: white;
+  margin-top: 14px;
+}
+
+.eu-app .btn-resend:hover {
+  transform: translateY(-2px);
+}
+
+.eu-app .edit-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.eu-app .action-btn {
+  flex: 1;
+}
+
+/* ================= MODAL ================= */
+.eu-app .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  padding: 20px;
+}
+
+.eu-app .modal-box {
+  background: #ffffff;
+  width: 100%;
+  max-width: 380px;
+  margin: auto;
+  border-radius: 20px;
+  padding: 20px 18px;
+  position: relative;
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.25);
+  animation: euPopup 0.25s ease;
+}
+
+@keyframes euPopup {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* ================= CLOSE BUTTON ================= */
+.eu-app .close-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #64748b;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .eu-app .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .eu-app .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-radius: 0;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .eu-app .dashboard-content {
+    margin-left: 0;
+    padding: 24px;
+  }
+
+  .eu-app .details-card {
+    max-width: 100%;
+  }
+
+  .eu-app .detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .eu-app .btn-small {
+    width: 100%;
+  }
+}
+
+/* ================= TOAST ================= */
+.eu-app .toast {
+  position: fixed;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 14px 26px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  z-index: 20000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  animation: euToastSlide 0.3s ease;
+}
+
+.eu-app .toast-success { background: #22c55e; color: white; }
+.eu-app .toast-error   { background: #ef4444; color: white; }
+.eu-app .toast-info    { background: #4caf93; color: white; }
+
+@keyframes euToastSlide {
+  from { opacity: 0; transform: translate(-50%, -20px); }
+  to   { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* ================= OTP ================= */
+.eu-app .otp-box-container {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.eu-app .otp-box:disabled {
+  background-color: #e5e7eb;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.eu-app .otp-success {
+  border: 2px solid #22c55e !important;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+  background-color: #f0fdf4;
+}
+
+/* ================= PROFILE PAGE ================= */
+.eu-app .profile-horizontal {
+  display: flex;
+  gap: 28px;
+  margin-top: 24px;
+}
+
+.eu-app .profile-field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.eu-app .profile-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+.eu-app .profile-input {
+  height: 46px;
+  padding: 10px 14px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #0f172a;
+  transition: all 0.2s ease;
+}
+
+.eu-app .profile-input:disabled {
+  cursor: not-allowed;
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.eu-app .profile-input:not(:disabled):focus {
+  outline: none;
+  border-color: #4caf93;
+  box-shadow: 0 0 0 4px rgba(76, 175, 147, 0.2);
+}
+
+.eu-app .profile-actions {
+  margin-top: 28px;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .eu-app .profile-horizontal {
+    flex-direction: column;
+    gap: 18px;
+  }
+}
+
+/* ================= RESEND OTP ================= */
+.eu-app .resend-otp {
+  margin-left: 16px;
+  background: transparent;
+  border: none;
+  color: #4caf93;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.eu-app .resend-otp:hover {
+  background: rgba(76, 175, 147, 0.12);
+}
+
+.eu-app .resend-otp:active {
+  transform: scale(0.96);
+}

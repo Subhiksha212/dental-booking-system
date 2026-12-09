@@ -1,0 +1,107 @@
+.transferred-card {
+  padding: 16px;
+}
+
+.tp-search-wrap {
+  margin-bottom: 14px;
+}
+
+.tp-search-input {
+  width: min(430px, 100%);
+  height: 44px;
+  border: 1px solid #cfd3d9;
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 15px;
+  color: #374151;
+  outline: none;
+  background: #fff;
+}
+
+.tp-search-input:focus {
+  border-color: #5ea29a;
+}
+
+.tp-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tp-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 980px;
+  table-layout: fixed;
+}
+
+.tp-table th,
+.tp-table td {
+  border: 1px solid #cfcfcf;
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 14px;
+  color: #1f2937;
+  vertical-align: middle;
+}
+
+.tp-table th {
+  background: #6fae9e;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.tp-table tbody tr:nth-child(odd) {
+  background: #dce8e6;
+}
+
+.tp-table tbody tr:nth-child(even) {
+  background: #ffffff;
+}
+
+.tp-patient-link {
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  color: #2f68bd;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.tp-patient-link:hover {
+  text-decoration: underline;
+}
+
+.tp-status {
+  font-weight: 700;
+}
+
+.tp-status-pending {
+  color: #d9842f;
+}
+
+.tp-status-no {
+  color: #1f2937;
+}
+
+.tp-empty {
+  text-align: center;
+  padding: 20px !important;
+  color: #6b7280 !important;
+}
+
+@media (max-width: 900px) {
+  .tp-table th,
+  .tp-table td,
+  .tp-patient-link {
+    font-size: 12px;
+    padding: 8px 8px;
+  }
+
+  .tp-search-input {
+    height: 40px;
+    font-size: 14px;
+  }
+}

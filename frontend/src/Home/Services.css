@@ -1,0 +1,91 @@
+.services-title {
+  /* font-size: 36px;
+  margin-bottom: 50px;
+  color: #134e4a;
+  font-weight: 700;
+  letter-spacing: 1px; */
+  
+  font-size: 42px;
+  font-weight: 700;
+  color: #2f6f67;
+  margin-bottom: 70px;
+  position: relative;
+}
+
+.service-card {
+  background: linear-gradient(135deg, #65d9b8, #49c5a1);
+  border-radius: 16px;
+  padding: 35px 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2), inset 0 0 0 rgba(255,255,255,0.2);
+  transition: all 0.35s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card:hover::before {
+  left: 100%;
+}
+
+.service-card:hover {
+
+  transform: translateY(-12px) scale(1.03);
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.3),
+    0 0 25px rgba(101, 217, 184, 0.6);
+
+}
+
+.service-card:hover .service-icon {
+  transform: scale(1.15) rotate(5deg);
+}
+
+.service-card h4 {
+  color: #0f2e2a;
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.card-body img{
+ width: 70px;
+ margin-bottom: 20px;
+}
+
+
+.modal-animation img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+  border: 2px solid #134e4a;
+  box-shadow: 
+    0 8px 20px rgba(0,0,0,0.2),
+    0 0 10px rgba(19, 78, 74, 0.3);
+  transition: all 0.4s ease;
+}
+
+/* Hover effect */
+.modal-animation img:hover {
+  transform: scale(1.02);
+  box-shadow: 
+    0 15px 35px rgba(0,0,0,0.3),
+    0 0 20px rgba(19, 78, 74, 0.6);
+
+}
+
+
+/* /////////////////////////////////////////// */
+@media(max-width: 768px) {
+  .modal-animation p{
+    font-size: 12px;
+  }
+  .modal-animation h4{
+    font-size: 18px;
+  }
+  .card-body h5{
+    font-size: medium;
+  }
+
+}

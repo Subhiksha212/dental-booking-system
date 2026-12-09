@@ -1,0 +1,139 @@
+.patient-info-layout {
+  display: grid;
+  grid-template-columns: minmax(420px, 1fr) minmax(420px, 1fr);
+  gap: 28px;
+  margin-top: 8px;
+  align-items: start;
+}
+
+.info-block {
+  display: grid;
+  row-gap: 10px;
+  min-width: 0;
+}
+
+.info-pair {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  align-items: start;
+  column-gap: 12px;
+  padding-bottom: 4px;
+  border-bottom: none;
+}
+
+.info-pair-input {
+  align-items: start;
+  padding-top: 2px;
+}
+
+.info-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #3d8f87;
+  line-height: 1.4;
+}
+
+.info-value {
+  font-size: 15px;
+  font-weight: 400;
+  color: #1f2937;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+/* New: wrappers for inputs embedded inside column pairs */
+.info-input-wrap {
+  width: 100%;
+  max-width: 280px;
+  min-width: 240px;
+}
+
+.patient-info-select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  background: var(--white);
+  color: #1f2937;
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.patient-info-select:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 2px var(--primary-green-lighter);
+}
+
+/* Referred In */
+.referred-input-wrap {
+  width: 100%;
+  max-width: 320px;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.referred-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #1f2937;
+  font-family: var(--font-family);
+  cursor: pointer;
+  min-height: 24px;
+}
+
+.referred-checkbox-label input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--primary-green);
+}
+
+.referral-details-input {
+  width: 100%;
+}
+
+/* Remove old continuation row behavior (no longer used) */
+.patient-info-input-row,
+.patient-info-input-label {
+  display: none;
+}
+
+/* Keep layout wide first; stack only on smaller widths */
+@media (max-width: 1100px) {
+  .patient-info-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .info-input-wrap,
+  .referred-input-wrap {
+    max-width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .info-pair {
+    grid-template-columns: 135px minmax(0, 1fr);
+    column-gap: 10px;
+  }
+
+  .info-label {
+    font-size: 14px;
+  }
+
+  .info-value {
+    font-size: 15px;
+  }
+
+  .patient-info-select {
+    font-size: 14px;
+    min-height: 42px;
+  }
+}

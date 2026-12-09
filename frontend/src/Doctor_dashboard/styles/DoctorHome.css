@@ -1,0 +1,290 @@
+.layout{
+  display:flex;
+}
+
+/* RIGHT SIDE DASHBOARD */
+
+.dashboard{
+  margin-left:250px;
+  padding:40px;
+  background:#f5f9f8;
+  min-height:100vh;
+  width:100%;
+}
+
+.dashboard-title{
+  margin-bottom:30px;
+  color:#2f8f83;
+}
+
+/* GRID */
+
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+
+  
+}
+
+/* CARD */
+
+/* .card{
+  background:whiite;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 6px 16px rgba(0,0,0,0.10);
+  transition:0.2s ease;
+  height:120px;
+}
+
+
+
+
+.card:hover{
+  transform:translateY(-4px);
+} */
+
+.card{
+  background:#f9fafb;
+  border-radius:10px;
+  padding:20px 24px;
+  border:2px solid #e5e7eb;
+  transition:all 0.25s ease;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+.card h4{
+  font-size:15px;
+  font-weight:500;
+  color:#4b5563;
+  margin-bottom:8px;
+}
+
+.card h2{
+  font-size:28px;
+  font-weight:600;
+  color:#1f2937;
+}
+
+.card:nth-child(1){
+  background:#eef2ff;
+  border-color:#c7d2fe;
+}
+
+
+.card:nth-child(2){
+  background:#ecfdf5;
+  border-color:#bbf7d0;
+}
+
+.card:nth-child(3){
+  background:#f5f3ff;
+  border-color:#ddd6fe;
+}
+
+.card:nth-child(4){
+  background:#fefce8;
+  border-color:#fde68a;
+}
+
+.card:nth-child(5){
+  background:#fef2f2;
+  border-color:#fecaca;
+}
+
+.card:nth-child(6){
+  background:#ecfeff;
+  border-color:#a5f3fc;
+}
+
+.card:nth-child(7){ 
+  background:#eef2ff; 
+  border-color:#c7d2fe; 
+}
+
+.card:nth-child(8){ background:#ecfdf5; border-color:#bbf7d0; }
+
+.card:nth-child(9){ background:#f5f3ff; border-color:#ddd6fe; }
+
+.card:nth-child(10){
+  background:#ffd8d8;
+  border-color:#ff8d8d;
+}
+.card:nth-child(11){
+  background:#ecfeff;
+  border-color:#a5f3fc;
+}
+.card:nth-child(12){
+  background:#feffd0;
+  border-color:#b3ad4a;
+}
+.card:nth-child(13){
+  background:#ecfeff;
+  border-color:#a5f3fc;
+}
+
+
+.dashboard-overview{
+  font-size:28px;
+  font-weight:600;
+  color:#2f3e46;
+  margin-bottom:25px;
+  position:relative;
+}
+.card{
+  position:relative;
+}
+.doctor-info-card{
+  background:#ffffff;
+  border-radius:10px;
+  padding:18px 24px;
+  margin-bottom:25px;
+  border:2px solid #e5e7eb;
+  box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.doctor-info-card h3{
+  margin:0;
+  font-size:22px;
+  font-weight:600;
+  color:#2f3e46;
+}
+
+.doctor-info-card p{
+  margin-top:6px;
+  color:#6b7280;
+  font-size:14px;
+}
+/* .card::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  height:100%;
+  width:6px;
+  background:#2f8f83;
+  border-radius:6px 0 0 6px;
+} */
+
+/* decorative line under heading */
+/* 
+.dashboard-overview::after{
+  content:"";
+  width:60px;
+  height:4px;
+  background:#2f8f83;
+  position:absolute;
+  left:0;
+  bottom:-8px;
+  border-radius:3px;
+} */
+
+@media (max-width:768px){
+
+  .layout{
+    flex-direction:column;
+  }
+
+  .dashboard{
+    max-width: 100%;
+    margin-left:0;
+    padding:25px;
+  }
+
+  .card-grid{
+    grid-template-columns:1fr;
+  }
+
+}
+
+.dashboard-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  margin-bottom:25px;
+}
+
+.doctor-profile{
+  text-align:right;
+}
+
+.doctor-profile h3{
+  margin:0;
+  font-size:20px;
+  font-weight:600;
+  color:#2f3e46;
+}
+
+.doctor-profile p{
+  margin-top:4px;
+  color:#6b7280;
+  font-size:14px;
+}
+
+/* ================= DOCTOR ANALYTICS CHARTS ================= */
+
+.doctor-analytics-section {
+  margin-top: 40px;
+}
+
+.doctor-analytics-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2f3e46;
+  margin-bottom: 24px;
+}
+
+.doctor-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.doctor-chart-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  border: 1px solid #e5e7eb;
+}
+
+.doctor-chart-card canvas {
+  max-height: 280px;
+}
+
+.doctor-chart-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2f3e46;
+  margin-bottom: 16px;
+}
+
+.doctor-chart-empty {
+  color: #9ca3af;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.doctor-bar-chart-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  border: 1px solid #e5e7eb;
+  margin-top: 24px;
+}
+
+.doctor-bar-chart-inner {
+  height: 320px;
+}
+
+@media (max-width: 768px) {
+  .doctor-charts-grid {
+    grid-template-columns: 1fr;
+  }
+}

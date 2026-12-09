@@ -1,0 +1,621 @@
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2f8f83;
+  margin-bottom: 25px;
+  margin-top: 0;
+}
+
+.calendar-card {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.month-year {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2f8f83;
+  margin: 0;
+  min-width: 150px;
+  text-align: center;
+}
+
+.nav-button {
+  background: #2f8f83;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-button:hover {
+  background: #267971;
+}
+
+.nav-button:active {
+  background: #1f5c54;
+}
+
+.calendar-container {
+  margin-top: 15px;
+}
+
+.day-names {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.day-name {
+  text-align: center;
+  font-weight: 600;
+  font-size: 12px;
+  color: #2f8f83;
+  padding: 8px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.calendar-day {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+  background: #ffffff;
+  min-height: 45px;
+  position: relative;
+}
+
+.calendar-day.empty-day {
+  background: #f9f9f9;
+  cursor: default;
+  border-color: #f0f0f0;
+}
+
+.calendar-day.active-day {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.calendar-day.active-day:hover {
+  background: #eef6f5;
+  border-color: #2f8f83;
+}
+
+.day-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calendar-day.today {
+  background: #e0f1ef;
+  border-color: #2f8f83;
+  font-weight: 700;
+  color: #2f8f83;
+}
+
+.appointment-dot {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  background: #4caf50;
+  border-radius: 50%;
+  border: 1px solid #2f8f83;
+}
+
+.calendar-day.today .appointment-dot {
+  background: #2f8f83;
+}
+
+/* ==========================================
+   Redesigned Modal & Table (appt- Namespace)
+   ========================================== */
+
+.appt-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(15, 23, 42, 0.35); /* Softer overlay shade */
+  backdrop-filter: blur(4px); /* Modern blur effect */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.appt-modal-content {
+  position: relative;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.03);
+  max-width: 740px; /* Reduced width around 700px - 750px */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  z-index: 1001;
+  max-height: 85vh;
+  overflow: hidden; /* Clips top corners of header */
+}
+
+.appt-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 28px;
+  background: #2f8f83; /* Single teal header */
+  color: #ffffff;
+  border-bottom: none;
+  gap: 15px;
+}
+
+.appt-modal-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.appt-modal-body {
+  padding: 28px;
+  overflow-y: auto;
+  flex: 1;
+  background: #ffffff; /* White modal body */
+}
+
+.appt-table-container {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #e6f0ee; /* Subtle dashboard border */
+}
+
+.appt-modal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.appt-modal-table thead {
+  background: #f2faf9; /* Light header row style */
+}
+
+.appt-modal-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #2f8f83; /* Teal text instead of solid teal background */
+  white-space: nowrap;
+  border-bottom: 2px solid #e2f0ed;
+}
+
+.appt-modal-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f0f4f3; /* Light gray separators */
+  color: #4a5568;
+}
+
+.appt-modal-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.appt-modal-table tbody tr {
+  background: #ffffff; /* White table body */
+  transition: background-color 0.15s ease;
+}
+
+.appt-modal-table tbody tr:hover {
+  background: #fafdfd; /* Very soft hover effect */
+}
+
+.appt-status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 9999px; /* Rounded pill design */
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.appt-status-badge.status-pending {
+  background: #fffbeb; /* Soft yellow background */
+  color: #b45309; /* Dark yellow text */
+}
+
+.appt-status-badge.status-completed {
+  background: #ecfdf5; /* Soft green background */
+  color: #047857; /* Dark green text */
+}
+
+.appt-no-appointments {
+  text-align: center;
+  padding: 40px 20px;
+  color: #718096;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.appt-slot-legend-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.appt-slot-legend-item {
+  display: flex;
+  align-items: center;
+}
+
+.appt-slot-dot {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  margin-right: 6px;
+}
+
+.appt-slot-dot-free { background: #2f8f83; }
+.appt-slot-dot-booked { background: #1f2430; }
+
+.appt-slot-detail-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  border-radius: inherit;
+}
+
+.appt-slot-detail-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px 24px;
+  width: 90%;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.08);
+}
+
+.appt-slot-detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 13px;
+}
+
+.appt-slot-detail-row span:first-child {
+  color: #8a94a6;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.appt-slot-detail-row strong {
+  color: #2f3e46;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.appt-slot-detail-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  line-height: 1;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.appt-slot-detail-close:hover {
+  color: #475569;
+}
+
+.appt-slot-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+.appt-slot-tile {
+  border-radius: 10px;
+  padding: 12px 10px;
+  text-align: center;
+  border: 1px solid #e6f0ee;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.appt-slot-tile.free {
+  background: linear-gradient(155deg, rgba(224, 243, 238, 0.9), rgba(247, 253, 251, 0.9));
+  border-color: rgba(47, 143, 131, 0.28);
+}
+
+.appt-slot-tile.free:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(47, 143, 131, 0.15);
+}
+
+.appt-slot-tile.booked {
+  background: #1f2430;
+  border-color: #1f2430;
+  cursor: pointer;
+}
+
+.appt-slot-tile.booked:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.appt-slot-tile.appt-slot-tile-selected {
+  outline: 2px solid #2f8f83;
+  outline-offset: 2px;
+}
+
+.appt-slot-tile.booked .appt-slot-tile-time {
+  color: #ffffff;
+}
+
+.appt-slot-tile.booked .appt-slot-tile-patient {
+  color: #cbd5e1;
+}
+
+.appt-slot-tile-time {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2f3e46;
+  margin-bottom: 6px;
+}
+
+.appt-slot-tile-patient {
+  font-size: 12.5px;
+  color: #4a5568;
+  margin-bottom: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.appt-slot-tile-free-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2f8f83;
+}
+
+.appt-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 18px 28px;
+  border-top: 1px solid #f0f4f3;
+  gap: 12px;
+  background: #ffffff; /* Remove the heavy gray appearance */
+}
+
+.appt-close-modal-button {
+  background: #2f8f83; /* Accent button color */
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.appt-close-modal-button:hover {
+  background: #24756b;
+}
+
+.appt-close-modal-button:active {
+  background: #1a564e;
+}
+
+/* ==========================================
+   Responsive Scaling
+   ========================================== */
+
+@media (max-width: 768px) {
+  .calendar-card {
+    padding: 15px;
+  }
+
+  .calendar-header {
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+
+  .month-year {
+    font-size: 16px;
+    min-width: 120px;
+  }
+
+  .nav-button {
+    width: 36px;
+    height: 36px;
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .day-names {
+    gap: 4px;
+    margin-bottom: 4px;
+  }
+
+  .day-name {
+    font-size: 11px;
+    padding: 6px 0;
+  }
+
+  .calendar-grid {
+    gap: 4px;
+  }
+
+  .calendar-day {
+    min-height: 40px;
+    font-size: 12px;
+  }
+
+  /* Modal Mobile Scale */
+  .appt-modal-overlay {
+    padding: 16px;
+  }
+
+  .appt-modal-content {
+    max-height: 90vh;
+  }
+
+  .appt-modal-header {
+    padding: 16px 20px;
+  }
+
+  .appt-modal-title {
+    font-size: 16px;
+  }
+
+  .appt-close-button {
+    width: 28px;
+    height: 28px;
+    font-size: 18px;
+  }
+
+  .appt-modal-body {
+    padding: 20px;
+  }
+
+  .appt-modal-table {
+    font-size: 12.5px;
+  }
+
+  .appt-modal-table th,
+  .appt-modal-table td {
+    padding: 10px 12px;
+  }
+
+  .appt-modal-footer {
+    padding: 14px 20px;
+  }
+
+  .appt-close-modal-button {
+    padding: 8px 18px;
+    font-size: 12px;
+  }
+
+  .appt-slot-tile-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+  }
+
+  .appt-slot-tile {
+    padding: 10px 8px;
+  }
+
+  .appt-slot-tile-time {
+    font-size: 11.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .calendar-card {
+    padding: 12px;
+  }
+
+  .calendar-header {
+    gap: 10px;
+  }
+
+  .month-year {
+    font-size: 14px;
+    min-width: 100px;
+  }
+
+  .nav-button {
+    width: 32px;
+    height: 32px;
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+  .calendar-day {
+    min-height: 36px;
+    font-size: 11px;
+  }
+
+  /* Modal Extra-Small Mobile Scale */
+  .appt-modal-overlay {
+    padding: 12px;
+  }
+
+  .appt-modal-header {
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  .appt-modal-title {
+    font-size: 14px;
+  }
+
+  .appt-modal-body {
+    padding: 14px;
+  }
+
+  .appt-modal-table {
+    font-size: 11.5px;
+  }
+
+  .appt-modal-table th,
+  .appt-modal-table td {
+    padding: 8px 10px;
+  }
+
+  .appt-modal-footer {
+    padding: 10px 14px;
+  }
+}

@@ -1,0 +1,5 @@
+.nutritional-status .radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}

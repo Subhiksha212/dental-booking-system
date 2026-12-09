@@ -1,0 +1,76 @@
+.hospitalization-section .empty-text {
+  color: var(--gray-text);
+  font-size: 14px;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.entry-card {
+  border: 1px solid var(--gray-border);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  background: var(--gray-light);
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.entry-number {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--primary-green);
+}
+
+.entry-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.entry-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.add-btn {
+  background-color: var(--primary-green);
+  color: var(--white);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: var(--primary-green-light);
+}
+
+.delete-btn {
+  background: none;
+  border: 1px solid var(--red);
+  color: var(--red);
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.delete-btn:hover {
+  background-color: var(--red);
+  color: var(--white);
+}
+
+@media (max-width: 640px) {
+  .entry-grid {
+    grid-template-columns: 1fr;
+  }
+}

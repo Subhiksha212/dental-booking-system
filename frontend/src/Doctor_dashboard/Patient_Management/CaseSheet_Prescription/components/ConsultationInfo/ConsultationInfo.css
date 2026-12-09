@@ -1,0 +1,50 @@
+.consultation-info .consultation-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.consultation-info .consultation-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.consultation-info .consultation-field label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--gray-text);
+}
+
+.consultation-info .consultation-field input {
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: var(--font-family);
+  transition: border-color 0.2s;
+}
+
+.consultation-info .consultation-field input:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 2px var(--primary-green-lighter);
+}
+
+.consultation-info .readonly-field {
+  background-color: var(--gray-light);
+  color: var(--primary-green);
+  font-weight: 600;
+  cursor: default;
+}
+
+.consultation-info .readonly-field:focus {
+  border-color: var(--gray-border);
+  box-shadow: none;
+}
+
+@media (max-width: 640px) {
+  .consultation-info .consultation-row {
+    grid-template-columns: 1fr;
+  }
+}

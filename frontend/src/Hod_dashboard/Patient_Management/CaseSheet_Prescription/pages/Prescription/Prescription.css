@@ -1,0 +1,346 @@
+.rx-prescription-container {
+  position: relative;
+  padding: 20px;
+  max-width: 950px;
+  margin: 0 auto;
+  background: var(--white, #fff);
+  border-radius: 10px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* MAIN HEADING BELOW HEADER */
+.rx-main-heading {
+  margin: 10px 0 14px;
+  text-align: left;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--primary-green, #0d7a5f);
+  line-height: 1.2;
+}
+
+/* (kept if used elsewhere) */
+.rx-title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--primary-green, #0d7a5f);
+  margin-bottom: 16px;
+}
+
+/* BACK BTN WRAPPER */
+.rx-prescription-top-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.rx-back-btn {
+  background: var(--primary-green, #0d7a5f);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.rx-back-btn:hover {
+  background: var(--primary-green-light, #179174);
+}
+
+/* PATIENT SECTION */
+.rx-patient-section {
+  margin-bottom: 22px;
+}
+
+.rx-patient-section .rx-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  margin-top: 0;
+}
+
+.rx-patient-section input,
+.rx-patient-section select,
+.rx-date-picker {
+  flex: 1;
+  min-width: 160px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border, #dfe5e7);
+  border-radius: 6px;
+  background: #fff;
+  color: #1f2937;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.rx-patient-section textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border, #dfe5e7);
+  border-radius: 6px;
+  background: #fff;
+  color: #1f2937;
+  font-size: 14px;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.rx-patient-section input:focus,
+.rx-patient-section select:focus,
+.rx-date-picker:focus,
+.rx-patient-section textarea:focus {
+  outline: none;
+  border-color: var(--primary-green, #0d7a5f);
+  box-shadow: 0 0 0 2px rgba(13, 122, 95, 0.1);
+}
+
+.rx-patient-section input[readonly],
+.rx-patient-section textarea[readonly],
+.rx-patient-section select:disabled,
+.rx-date-picker:disabled {
+  background: #f8faf9;
+  color: #4b5563;
+  cursor: not-allowed;
+}
+
+/* TABLE */
+.rx-prescription-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: visible;
+  border: 1px solid var(--gray-border, #dfe5e7);
+}
+
+.rx-prescription-table th {
+  background: var(--primary-green, #0d7a5f);
+  color: #fff;
+  padding: 10px 8px;
+  font-size: 13px;
+  text-align: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.rx-prescription-table th p {
+  margin: 2px 0 0;
+  font-size: 11px;
+  font-weight: 500;
+  opacity: 0.95;
+}
+
+.rx-prescription-table th:last-child {
+  border-right: none;
+}
+
+.rx-prescription-table td {
+  padding: 10px 8px;
+  text-align: center;
+  vertical-align: middle;
+  border-right: 1px solid #edf1f2;
+  overflow: visible;
+}
+
+.rx-prescription-table td:last-child {
+  border-right: none;
+}
+
+.rx-prescription-table tbody tr {
+  border-bottom: 1px solid #edf1f2;
+}
+
+.rx-prescription-table tbody tr:nth-child(even) {
+  background: #fcfdfd;
+}
+
+.rx-prescription-table tbody tr:hover {
+  background: #f4faf7;
+}
+
+/* INPUT STYLE INSIDE TABLE */
+.rx-prescription-table input,
+.rx-prescription-table select {
+  width: 100%;
+  max-width: 100%;
+  border: 1px solid var(--gray-border, #dfe5e7);
+  outline: none;
+  padding: 6px 8px;
+  background: #fff;
+  text-align: center;
+  font-size: 13px;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.rx-prescription-table input:focus,
+.rx-prescription-table select:focus {
+  border-color: var(--primary-green, #0d7a5f);
+  box-shadow: 0 0 0 2px rgba(13, 122, 95, 0.1);
+}
+
+/* SUGGESTIONS */
+.rx-suggestion-box {
+  position: relative;
+  overflow: visible;
+}
+
+.rx-suggestions {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  background: #fff;
+  border: 1px solid var(--gray-border, #dfe5e7);
+  width: 100%;
+  z-index: 9999;
+  max-height: 160px;
+  overflow-y: auto;
+  border-radius: 6px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.rx-suggestions div {
+  padding: 8px 10px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.rx-suggestions div:hover {
+  background: #eef8f4;
+}
+
+/* DOSAGE */
+.rx-dosage {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.rx-dose-box {
+  width: 32px;
+  height: 30px;
+  border: 1px solid #b9d7cc;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 11px;
+  background: #fff;
+  color: #234;
+}
+
+.rx-dose-box.active {
+  background: var(--primary-green, #0d7a5f);
+  color: #fff;
+  font-weight: 700;
+  border-color: var(--primary-green, #0d7a5f);
+}
+
+/* BUTTONS */
+.rx-add-btn {
+  background: var(--primary-green, #0d7a5f);
+  color: #fff;
+  padding: 9px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.rx-add-btn:hover {
+  background: var(--primary-green-light, #179174);
+}
+
+/* ADVICE */
+.rx-advice-section {
+  margin-top: 22px;
+}
+
+.rx-advice-section textarea {
+  width: 100%;
+  border: 1px solid var(--gray-border, #dfe5e7);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.rx-advice-section textarea:focus {
+  outline: none;
+  border-color: var(--primary-green, #0d7a5f);
+  box-shadow: 0 0 0 2px rgba(13, 122, 95, 0.1);
+}
+
+/* VISIT */
+.rx-visit-section {
+  margin-top: 18px;
+}
+
+.rx-visit-section label {
+  color: #1f2937;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.rx-visit-section input {
+  width: 250px;
+  border: 1px solid var(--gray-border, #dfe5e7);
+  padding: 9px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.rx-visit-section input:focus {
+  outline: none;
+  border-color: var(--primary-green, #0d7a5f);
+  box-shadow: 0 0 0 2px rgba(13, 122, 95, 0.1);
+}
+
+/* SAVE BUTTONS */
+.rx-buttons {
+  margin-top: 22px;
+  text-align: center;
+}
+
+.rx-save-btn,
+.rx-print-btn {
+  background: var(--primary-green, #0d7a5f);
+  color: #fff;
+  padding: 10px 24px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.rx-save-btn:hover,
+.rx-print-btn:hover {
+  background: var(--primary-green-light, #179174);
+}
+
+.rx-small {
+  width: 56px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .rx-prescription-container {
+    padding: 14px;
+  }
+
+  .rx-prescription-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .rx-visit-section input {
+    width: 100%;
+    max-width: 280px;
+  }
+}

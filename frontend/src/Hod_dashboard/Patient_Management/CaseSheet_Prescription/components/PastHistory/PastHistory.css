@@ -1,0 +1,65 @@
+.past-history .disease-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+/* Make each disease item match Personal History style */
+.past-history .checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.past-history .checkbox-label input[type='checkbox'] {
+  accent-color: var(--primary-green);
+  width: 16px;
+  height: 16px;
+}
+
+.past-history .sub-section {
+  margin-top: 20px;
+  padding-top: 16px;
+}
+
+.past-history .sub-title {
+  font-size: 15px;
+  color: var(--primary-green);
+  margin-bottom: 10px;
+}
+
+/* Others Disease Input */
+.past-history .other-disease-box {
+  margin-top: 12px;
+}
+
+.past-history .other-disease-box label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-text);
+  margin-bottom: 6px;
+}
+
+.past-history .other-disease-box .voice-input textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: var(--font-family);
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.past-history .other-disease-box .voice-input textarea:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 2px var(--primary-green-lighter);
+}

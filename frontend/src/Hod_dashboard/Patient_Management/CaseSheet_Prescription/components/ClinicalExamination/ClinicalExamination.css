@@ -1,0 +1,44 @@
+.clinical-field {
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+}
+
+.clinical-field:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* This is the one actually used in JSX */
+.clinical-examination .sub-title {
+  color: var(--primary-green);
+  font-weight: 600;
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+/* optional: keep if used elsewhere */
+.clinical-label {
+  display: block;
+  font-weight: 600;
+  color: var(--primary-green);
+  margin-bottom: 6px;
+  font-family: var(--font-family);
+}
+
+.clinical-field .voice-input textarea {
+  min-height: 120px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  resize: vertical;
+}
+
+.clinical-field .voice-input textarea:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 2px var(--primary-green-lighter);
+}

@@ -1,0 +1,330 @@
+/* ================= SUMMARY TILES ================= */
+
+.hod-td-tiles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.hod-td-tile {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hod-td-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+}
+
+.hod-td-tile h4 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  margin: 0 0 8px 0;
+}
+
+.hod-td-tile p {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+}
+
+.hod-td-tile-green  { color: #16a34a !important; }
+.hod-td-tile-amber  { color: #d97706 !important; }
+.hod-td-tile-blue   { color: #2563eb !important; }
+
+/* ================= TODAY'S PATIENT COUNT ================= */
+
+.hod-td-today-section {
+  margin-bottom: 24px;
+}
+
+.hod-td-today-title {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+.hod-td-today-grid {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hod-td-today-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: white;
+  border: 2px solid #e0f2ef;
+  border-radius: 10px;
+  padding: 14px 20px;
+  min-width: 180px;
+}
+
+.hod-td-today-doctor {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 600;
+  color: #2f8f83;
+}
+
+.hod-td-today-count {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* ================= FILTER BAR ================= */
+
+.hod-td-filters {
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.hod-td-filters input,
+.hod-td-filters select {
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.hod-td-clear-btn {
+  min-width: 90px !important;
+  height: 48px;
+  background: #6b7280 !important;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hod-td-clear-btn:hover {
+  background: #4b5563 !important;
+}
+
+/* ================= SECTION LABEL ================= */
+
+.hod-td-section-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hod-td-live-dot {
+  font-size: 14px;
+  font-weight: 700;
+  color: #16a34a;
+  animation: hod-td-blink 1.2s ease-in-out infinite;
+}
+
+@keyframes hod-td-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+/* ================= TABLE ================= */
+
+.hod-td-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.hod-td-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-family: inherit;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(45, 60, 80, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.hod-td-table th {
+  padding: 14px 14px;
+  text-align: center;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #ffffff;
+  background: #3aa99b;
+  letter-spacing: 0.2px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+}
+
+.hod-td-table td {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #0f1724;
+  border: 1px solid #e8eef5;
+  vertical-align: middle;
+  text-align: center;
+  font-family: inherit;
+}
+
+.hod-td-table tbody tr:nth-child(even) {
+  background: #fbfdfe;
+}
+
+.hod-td-table tbody tr:hover {
+  background: rgba(45, 60, 80, 0.04);
+  transition: background 150ms ease;
+}
+
+.hod-td-row-live {
+  background: #f0fdf4 !important;
+}
+
+.hod-td-row-live:hover {
+  background: #dcfce7 !important;
+  transition: background 150ms ease;
+}
+
+/* ================= TABLE CELLS ================= */
+
+.hod-td-patient-id {
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  color: #2f8f83;
+}
+
+.hod-td-doctor {
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  color: #2f8f83;
+  text-align: left;
+}
+
+.hod-td-patient-name {
+  font-size: 14px;
+  font-family: inherit;
+  text-align: left;
+}
+
+.hod-td-complaint {
+  font-size: 14px;
+  font-family: inherit;
+  max-width: 280px;
+  white-space: normal;
+  line-height: 1.4;
+  color: #374151;
+  text-align: left;
+}
+
+/* ================= TIME TAKEN CELL ================= */
+
+.hod-td-time-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hod-td-time-range {
+  font-size: 14px;
+  font-family: inherit;
+  color: #6b7280;
+}
+
+.hod-td-time-range em {
+  font-size: 14px;
+  font-style: italic;
+  color: #16a34a;
+}
+
+/* ── live timer ── */
+.hod-td-live-timer {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #16a34a;
+}
+
+/* ── completed duration — color coded ── */
+.hod-td-done-duration,
+.hod-td-dur-green {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #16a34a;
+}
+
+.hod-td-dur-orange {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #d97706;
+}
+
+.hod-td-dur-red {
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #dc2626;
+}
+
+/* ================= STATUS BADGES ================= */
+
+.hod-td-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 600;
+}
+
+.hod-td-badge-live {
+  background: #fef9c3;
+  color: #a16207;
+}
+
+.hod-td-badge-done {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+/* ================= MESSAGES ================= */
+
+.hod-td-msg {
+  font-size: 14px;
+  font-family: inherit;
+  color: #6b7280;
+  padding: 16px 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .hod-td-tiles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hod-td-tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .hod-td-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

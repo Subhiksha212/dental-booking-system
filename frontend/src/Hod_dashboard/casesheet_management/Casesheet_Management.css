@@ -1,0 +1,447 @@
+:root{
+	--bg: #f4f7f9;
+	--primary: #2f8f83;
+	--primary-dark: #2c7a7b;
+	--accent: #1976d2;
+	--accent-2: #6a1b9a;
+	--status-pending: #ffc107;
+	--status-approved: #4caf50;
+	--status-redo: #4caf50;
+	--muted: #69707a;
+}
+
+.casesheet-management{
+	margin-left: 290px;
+	margin-right: 25px;
+	max-width: 85%;
+	padding: 1rem;
+	background: transparent;
+	font-family: Inter, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.casesheet-management h2{
+	color: var(--primary-dark);
+	margin: 0 0 1rem 0;
+	font-size: 1.25rem;
+	font-weight: 700;
+}
+
+/* Table container with horizontal scroll on small screens */
+.table-container{
+	width: 100%;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+}
+
+/* Main table styles */
+.casesheet-table{
+	width: 100%;
+	border-collapse: collapse;
+	background: #fff;
+	box-shadow: 0 6px 18px rgba(45, 60, 80, 0.08);
+	border-radius: 10px;
+	overflow: hidden;
+	min-width: 1200px;
+}
+
+/* Table headers */
+.casesheet-table thead th{
+	text-align: center;
+	padding: 16px 14px;
+	font-size: 0.95rem;
+	color: #ffffff;
+	background: #3aa99b;
+	font-weight: 700;
+	letter-spacing: 0.2px;
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	white-space: nowrap;
+}
+
+/* Table body cells */
+.casesheet-table tbody td{
+	padding: 14px 14px;
+	font-size: 0.98rem;
+	color: #0f1724;
+	border: 1px solid #e8eef5;
+	vertical-align: middle;
+	text-align: center;
+}
+
+.casesheet-table tbody tr:nth-child(even){
+	background: #fbfdfe;
+}
+
+.casesheet-table tbody tr:hover{
+	background: rgba(45, 60, 80, 0.04);
+	transition: background 150ms ease;
+}
+
+/* Cell-specific widths for better layout */
+.cell-sno{
+	width: 60px;
+	font-weight: 600;
+	color: var(--muted);
+}
+
+.cell-doctor{
+	min-width: 120px;
+	text-align: left;
+}
+
+.cell-patient-id{
+	width: 150px;
+	font-weight: 500;
+	white-space: nowrap;
+}
+
+.cell-patient-name{
+	min-width: 130px;
+	text-align: left;
+}
+
+.cell-date{
+	width: 110px;
+	white-space: nowrap;
+}
+
+.cell-complaint{
+	min-width: 130px;
+	text-align: left;
+}
+
+.cell-treatment{
+	min-width: 130px;
+	text-align: left;
+}
+
+.cell-action{
+	width: 90px;
+	padding: 12px 8px;
+}
+
+.cell-status{
+	width: 160px;
+	padding: 12px 10px;
+}
+
+/* No records message */
+.no-records{
+	text-align: center;
+	color: var(--muted);
+	font-style: italic;
+	padding: 20px !important;
+}
+
+/* View buttons - Case Sheet and Prescription */
+.view-button{
+	background: #2f8f83;
+	color: #fff;
+	padding: 8px 14px;
+	border: none;
+	border-radius: 6px;  
+	font-size: 0.85rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 150ms ease;
+	box-shadow: 0 2px 8px rgba(47, 143, 131, 0.2);
+	white-space: nowrap;
+}
+
+.view-button:hover{
+	background: #2c7a7b;
+	transform: translateY(-2px);
+	box-shadow: 0 4px 12px rgba(47, 143, 131, 0.3);
+}
+
+.view-button:active{
+	transform: translateY(0);
+	box-shadow: 0 2px 6px rgba(47, 143, 131, 0.2);
+}
+
+/* Status dropdown for Pending records */
+.status-dropdown{
+	width: 130px;
+	height: 38px;
+	padding: 0 8px;
+	border: 1px solid #F4B400;
+	border-radius: 6px;
+	font-size: 0.85rem;
+	font-weight: 600;
+	cursor: pointer;
+	background: #fffbf0;
+	color: #856404;
+	box-sizing: border-box;
+	appearance: none;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23856404'/%3E%3C/svg%3E");
+	background-repeat: no-repeat;
+	background-position: right 10px center;
+	padding-right: 28px;
+	transition: all 150ms ease;
+	width: 130px;
+	box-sizing: border-box;
+}
+
+.status-dropdown:hover{
+	border-color: #F4B400;
+	background: #fffef5;
+}
+
+.status-dropdown:focus{
+	outline: none;
+	border-color: #F4B400;
+	box-shadow: 0 0 0 3px rgba(228, 193, 97, 0.1);
+}
+
+/* Status badge styles */
+.status-badge{
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 130px;
+	height: 38px;
+	padding: 0 12px;
+	border-radius: 6px;
+	font-size: 0.85rem;
+	font-weight: 600;
+	white-space: nowrap;
+	letter-spacing: 0.3px;
+	box-sizing: border-box;
+	box-sizing: border-box;
+	text-align: center;
+}
+
+.status-badge-pending{
+	background: #fffbf0;
+	color: #856404;
+	border: 1px solid #F4B400;
+}
+
+.status-badge-approved{
+	background: #d4edda;
+	color: #155724;
+	border: 1px solid #4caf50;
+}
+
+.status-badge-redo{
+	background: #fff6f6;
+	color: #9f2f2f;
+	border: 1px solid #df8a8a;
+}
+
+/* Redo Request Modal */
+.redo-modal-backdrop{
+	position: fixed;
+	left: 0;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.4);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 9999;
+	animation: fadeIn 200ms ease;
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+.redo-modal{
+	background: #fff;
+	padding: 28px;
+	width: 540px;
+	max-width: 92%;
+	border-radius: 12px;
+	box-shadow: 0 12px 40px rgba(20, 30, 50, 0.15);
+	animation: slideUp 250ms ease;
+}
+
+@keyframes slideUp {
+	from {
+		transform: translateY(20px);
+		opacity: 0;
+	}
+	to {
+		transform: translateY(0);
+		opacity: 1;
+	}
+}
+
+.redo-modal h3{
+	margin: 0 0 10px 0;
+	color: var(--primary-dark);
+	font-size: 1.1rem;
+	font-weight: 700;
+}
+
+.redo-modal p{
+	margin: 0 0 16px 0;
+	color: #555;
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+
+.redo-modal textarea{
+	width: 100%;
+	padding: 12px 14px;
+	border: 2px solid #ddd;
+	border-radius: 8px;
+	font-size: 0.93rem;
+	font-family: inherit;
+	resize: vertical;
+	min-height: 120px;
+	transition: border-color 150ms ease;
+}
+
+.redo-modal textarea:focus{
+	outline: none;
+	border-color: var(--primary);
+	box-shadow: 0 0 0 3px rgba(47, 143, 131, 0.1);
+}
+
+.redo-modal textarea::placeholder{
+	color: #aaa;
+}
+
+/* Modal action buttons */
+.modal-actions{
+	display: flex;
+	justify-content: flex-end;
+	gap: 12px;
+	margin-top: 20px;
+}
+
+.modal-actions .btn{
+	padding: 10px 20px;
+	border-radius: 6px;
+	border: none;
+	cursor: pointer;
+	font-weight: 600;
+	font-size: 0.9rem;
+	transition: all 150ms ease;
+	white-space: nowrap;
+}
+
+.modal-actions .btn-cancel{
+	background: #e8eef5;
+	color: #333;
+	border: 1px solid #d0d8e2;
+}
+
+.modal-actions .btn-cancel:hover{
+	background: #dce5f0;
+	border-color: #b8c3d5;
+}
+
+.modal-actions .btn-submit{
+	background: var(--primary);
+	color: #fff;
+	border: 1px solid var(--primary);
+}
+
+.modal-actions .btn-submit:hover:not(:disabled){
+	background: var(--primary-dark);
+	border-color: var(--primary-dark);
+	transform: translateY(-2px);
+	box-shadow: 0 4px 12px rgba(47, 143, 131, 0.3);
+}
+
+.modal-actions .btn-submit:active:not(:disabled){
+	transform: translateY(0);
+}
+
+.modal-actions .btn:disabled{
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+/* Responsive design */
+@media (max-width: 1200px){
+	.casesheet-management{
+		margin-left: 260px;
+		max-width: 88%;
+	}
+
+	.casesheet-table{
+		min-width: 1000px;
+	}
+}
+
+@media (max-width: 980px){
+	.casesheet-management{
+		margin-left: 0;
+		margin-right: 0;
+		max-width: 100%;
+		padding: 0.75rem;
+	}
+
+	.casesheet-table{
+		min-width: 900px;
+	}
+
+	.casesheet-table thead th{
+		padding: 12px 10px;
+		font-size: 0.9rem;
+	}
+
+	.casesheet-table tbody td{
+		padding: 10px 10px;
+		font-size: 0.85rem;
+	}
+}
+
+@media (max-width: 640px){
+	.casesheet-management h2{
+		font-size: 1.1rem;
+		margin-bottom: 0.75rem;
+	}
+
+	.casesheet-table{
+		min-width: 750px;
+	}
+
+	.casesheet-table thead th{
+		padding: 10px 8px;
+		font-size: 0.8rem;
+	}
+
+	.casesheet-table tbody td{
+		padding: 8px 8px;
+		font-size: 0.8rem;
+	}
+
+	.view-button{
+		padding: 6px 10px;
+		font-size: 0.75rem;
+	}
+
+	.status-dropdown{
+		width: 110px;
+		height: 34px;
+		font-size: 0.75rem;
+	}
+
+	.status-badge{
+		width: 110px;
+		height: 34px;
+		font-size: 0.75rem;
+	}
+
+	.redo-modal{
+		padding: 20px;
+		width: 90vw;
+	}
+
+	.modal-actions .btn{
+		padding: 8px 14px;
+		font-size: 0.85rem;
+	}
+}

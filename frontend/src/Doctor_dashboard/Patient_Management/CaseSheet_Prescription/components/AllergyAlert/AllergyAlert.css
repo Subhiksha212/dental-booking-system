@@ -1,0 +1,24 @@
+.allergy-alert-banner {
+  margin: 12px 0 16px;
+  padding: 10px 14px;
+  border: 1px solid #f6b26b;
+  background: #fff3e0;
+  color: #8a4b08;
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.allergy-alert-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.allergy-alert-text strong {
+  font-weight: 700;
+}

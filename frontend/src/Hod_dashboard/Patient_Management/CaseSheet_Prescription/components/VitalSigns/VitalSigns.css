@@ -1,0 +1,23 @@
+.vital-signs .vitals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* Force text visible — prevents parent theme from making text white-on-white */
+.vital-signs .vitals-grid input {
+  color: #212121 !important;
+}
+
+.vital-signs .readonly-input {
+  background-color: var(--primary-green-lighter);
+  font-weight: 600;
+  color: var(--primary-green) !important;
+  cursor: default;
+}
+
+@media (max-width: 480px) {
+  .vital-signs .vitals-grid {
+    grid-template-columns: 1fr;
+  }
+}

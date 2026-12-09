@@ -1,0 +1,202 @@
+.tooth-chart-wrapper {
+  margin-top: 14px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.tooth-chart-table {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: auto;
+}
+
+/* protect from global table overrides */
+.tooth-chart-table {
+  display: table !important;
+}
+.tooth-chart-table tbody {
+  display: table-row-group !important;
+}
+.tooth-chart-table tr {
+  display: table-row !important;
+}
+.tooth-chart-table td {
+  display: table-cell !important;
+  white-space: nowrap;
+}
+
+.tooth-chart-table .number-row .num-cell {
+  width: 48px;
+  height: 22px;
+  text-align: center;
+  vertical-align: bottom;
+  font-family: var(--font-family);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gray-text);
+  padding: 2px 0;
+  user-select: none;
+  border: none;
+  background: none;
+}
+
+.tooth-chart-table .number-row .num-cell.clickable {
+  cursor: pointer;
+}
+
+.tooth-chart-table .number-row .num-cell.clickable:hover {
+  color: var(--primary-green);
+}
+
+.tooth-chart-table .number-row .num-cell.selected {
+  color: #1565c0;
+  font-weight: 800;
+}
+
+.tooth-chart-table .box-cell {
+  width: 48px;
+  height: 28px;
+  border: 1.5px solid #333;
+  background: var(--white);
+  text-align: center;
+  vertical-align: middle;
+  padding: 0;
+}
+
+.tooth-chart-table .box-cell.clickable {
+  cursor: pointer;
+}
+
+.tooth-chart-table .box-cell.clickable:hover {
+  background: var(--primary-green-lighter);
+}
+
+.tooth-chart-table .box-cell.selected {
+  background: #1565c0;
+}
+
+.tooth-chart-table .box-cell.selected .box-label {
+  color: var(--white);
+}
+
+.tooth-chart-table .no-box {
+  width: 48px;
+  height: 28px;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+.tooth-chart-table .labeled-box-row .box-cell {
+  height: 30px;
+}
+
+.box-label {
+  font-family: var(--font-family);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gray-text);
+  user-select: none;
+}
+
+.tooth-chart-table .empty-box-row .box-cell {
+  height: 28px;
+}
+
+.tooth-chart-table .deciduous-box-row .box-cell {
+  height: 26px;
+}
+
+.tooth-chart-table .midline-cell {
+  height: 5px;
+  background: #333;
+  padding: 0;
+  border: none;
+}
+
+/* ===== Selected Teeth Notes - flat/simple ===== */
+.selected-teeth-notes {
+  margin-top: 20px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+.notes-heading {
+  font-size: 15px;
+  color: var(--primary-green);
+  font-weight: 700;
+  font-family: var(--font-family);
+  margin: 0 0 10px 0;
+}
+
+.selected-teeth-table-scroll {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.selected-teeth-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  table-layout: fixed;
+  border: 1px solid #cfd8d5;
+  border-radius: 0;
+}
+
+.selected-teeth-table thead th {
+  text-align: left;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--primary-green);
+  background: #eef9f1;
+  padding: 10px 12px;
+  border: 1px solid #d5ddda;
+}
+
+.selected-teeth-table tbody td {
+  padding: 10px 12px;
+  vertical-align: top;
+  border: 1px solid #dfe5e3;
+}
+
+.selected-teeth-table .tooth-no-cell {
+  font-weight: 800;
+  color: var(--primary-green);
+}
+
+.selected-teeth-table .voice-input textarea {
+  width: 100%;
+  min-height: 54px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-border);
+  border-radius: 0;
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.selected-teeth-table .voice-input textarea:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 2px var(--primary-green-lighter);
+}
+
+.remove-tooth-btn {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 0;
+  cursor: pointer;
+  font-weight: 600;
+  width: 90px;
+}
+
+.remove-tooth-btn:hover {
+  filter: brightness(0.95);
+}
