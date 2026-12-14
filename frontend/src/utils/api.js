@@ -2,7 +2,15 @@
 // in the deployed environment (e.g. Vercel) to your Render backend's URL —
 // everywhere else in the app imports API_ORIGIN from here instead of
 // hardcoding localhost. Falls back to localhost for local development.
-export const API_ORIGIN = process.env.REACT_APP_API_BASE_URL || "http://localhost:5000";
+const DEFAULT_API_ORIGIN =
+  typeof window !== "undefined" &&
+  window.location &&
+  window.location.hostname !== "localhost" &&
+  window.location.hostname !== "127.0.0.1"
+    ? ""
+    : "http://localhost:5000";
+
+export const API_ORIGIN = process.env.REACT_APP_API_BASE_URL || DEFAULT_API_ORIGIN;
 const BASE_URL = `${API_ORIGIN}/api`;
 
 const getToken = () => localStorage.getItem("authToken");

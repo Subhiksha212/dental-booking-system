@@ -5,7 +5,15 @@ const fs = require('fs');
 // To switch to S3/cloud: replace saveFile, deleteFile, and fileUrl below with
 // SDK equivalents. Everything else (routes, controller) stays the same.
 
-const UPLOAD_ROOT = path.join(__dirname, '..', 'uploads');
+const os = require('os');
+
+// On serverless platforms (e.g. Vercel), the code bundle directory is read-only;
+// use a writable temporary directory unless UPLOAD_ROOT is explicitly configured.
+const UPLOAD_ROOT = process.env.UPLOAD_ROOT
+  ? path.resolve(process.env.UPLOAD_ROOT)
+  : process.env.VERCEL
+    ? path.join(os.tmpdir(), 'uploads')
+    : path.join(__dirname, '..', 'uploads');
 const ALLOWED_RASTER_MIMES = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/gif']);
 
 const ensureDir = (dir) => {

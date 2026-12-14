@@ -33,15 +33,29 @@ const db = require('./config/db');
 
 const app = express();
 
+app.set('trust proxy', 1);
+
 app.use(
   helmet({
     crossOriginResourcePolicy: { policy: 'cross-origin' },
   })
 );
 
-const allowedOrigins = (process.env.ALLOWED_ORIGIN || 'http://localhost:3000')
-  .split(',')
-  .map((origin) => origin.trim());
+const vercelOrigins = [
+  process.env.VERCEL_URL && `https://${process.env.VERCEL_URL}`,
+  process.env.VERCEL_PROJECT_PRODUCTION_URL && `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`,
+  process.env.VERCEL_BRANCH_URL && `https://${process.env.VERCEL_BRANCH_URL}`,
+].filter(Boolean);
+
+const allowedOrigins = Array.from(
+  new Set([
+    ...(process.env.ALLOWED_ORIGIN || 'http://localhost:3000')
+      .split(',')
+      .map((origin) => origin.trim())
+      .filter(Boolean),
+    ...vercelOrigins,
+  ])
+);
 
 app.use(cors({ origin: allowedOrigins }));
 app.use(express.json({ limit: '1mb' }));

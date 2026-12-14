@@ -10,3 +10,5 @@ frontend/frontend-dev-err.log
 frontend/frontend-dev.pid
 frontend/build_output.log
 frontend/build/
+.vercel
+frontend/.vercel
